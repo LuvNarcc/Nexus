@@ -12,9 +12,18 @@ if _G.Cleanup then pcall(_G.Cleanup); end;
 local Meta = {
     Services = setmetatable({}, { __index = function(T, Name) rawset(T, Name, cloneref(game:GetService(Name))); return rawget(T, Name); end });
     Lookup   = {};
+    Bundle   = function() return { Conns = {}; Destroy = function(Self) for _, Conn in pairs(Self.Conns) do Conn:Disconnect(); end; end; }; end;
     Sides    = {
         Offer   = { Input = "OfferInput";   Title = "Your Offer"; Label = "Offer Total: "   };
         Receive = { Input = "ReceiveInput"; Title = "Receive";    Label = "Receive Total: " };
+    };
+    Grids    = {
+        Offer          = { Path = {} };
+        Receive        = { Path = {} };
+        InspectKnife   = { Path = { "Trading", "InspectHold", "KnifeGrid" } };
+        InspectPet     = { Path = { "Trading", "InspectHold", "PetGrid" } };
+        InventoryKnife = { Path = { "TradeScreen", "Frame", "MyStuff", "KnifeInv", "KnifeGrid" } };
+        InventoryPet   = { Path = { "TradeScreen", "Frame", "MyStuff", "PetInv", "PetGrid" } };
     };
 };
 
@@ -23,7 +32,7 @@ Meta.Maid.Globals = function() _G.Cleanup = nil; end;
 _G.Cleanup = function() Meta.Maid:Destroy(); end;
 
 Meta.Loaded, Meta.Data = pcall(function() return Meta.Services.HttpService:JSONDecode(game:HttpGet("https://raw.githubusercontent.com/LuvNarcc/Nexus/refs/heads/main/Utils/AssassinValues.json")); end);
-if not Meta.Loaded then warn("Failed to load Assassin Values:", Meta.Data); Meta.Maid:Destroy(); return; end;
+if not Meta.Loaded then warn("Failed to load Values:", Meta.Data); Meta.Maid:Destroy(); return; end;
 
 for _, Category in pairs(Meta.Data) do
     for _, Knife in ipairs(Category) do
@@ -31,7 +40,8 @@ for _, Category in pairs(Meta.Data) do
     end;
 end;
 
-Meta.TradeInfo = Meta.Services.Players.LocalPlayer.PlayerGui:WaitForChild("ScreenGui"):WaitForChild("UI"):WaitForChild("TradeScreen"):WaitForChild("Frame"):WaitForChild("TradeInfo");
+Meta.UI = Meta.Services.Players.LocalPlayer.PlayerGui:WaitForChild("ScreenGui"):WaitForChild("UI");
+Meta.TradeInfo = Meta.UI:WaitForChild("TradeScreen"):WaitForChild("Frame"):WaitForChild("TradeInfo");
 
 for Name, Side in pairs(Meta.Sides) do
     Side.Holder = Meta.TradeInfo:FindFirstChild(Side.Input);
@@ -45,7 +55,7 @@ for Name, Side in pairs(Meta.Sides) do
     end;
 
     if not Side.Frame or not Side.TopBar then
-        warn("Can't find inputs for", Name, "| Frame:", Side.Frame, "| TopBar:", Side.TopBar);
+        warn("Failed to find inputs");
         Meta.Maid:Destroy();
         return;
     end;
@@ -73,34 +83,14 @@ for Name, Side in pairs(Meta.Sides) do
         Side.Total = 0;
 
         for _, Item in ipairs(Side.Frame:GetChildren()) do
-            if Item:IsA("GuiObject") and Item.Name ~= "EMPTY" then
-                Side.Value = Meta.Lookup[Item.Name];
-                Side.Tag   = Item:FindFirstChild("EMPTY");
+            if Item:IsA("GuiObject") then
                 Side.Num   = Item:FindFirstChild("Num");
                 Side.Count = Side.Num and tonumber(Side.Num.Text:match("%d+")) or 1;
-                Side.Total += (Side.Value or 0) * Side.Count;
+                Side.Total += (Meta.Lookup[Item.Name] or 0) * Side.Count;
 
-                if Side.Num and not Meta.Maid[Item] then
-                    Meta.Maid[Item] = Side.Num:GetPropertyChangedSignal("Text"):Connect(Side.Refresh);
-                end;
-
-                if Side.Value and Side.Tag then
-                    Side.Tag:Destroy();
-                elseif not Side.Value and not Side.Tag and Item:FindFirstChild("Rarity") then
-                    Side.Tag = Item.Rarity:Clone();
-
-                    for Property, Value in pairs({
-                        Name       = "EMPTY";
-                        Position   = UDim2.new(0.5, 0, 0.100000001, 0);
-                        Visible    = true;
-                        TextColor3 = Color3.fromRGB(255, 0, 0);
-                        Text       = "No Value";
-                        Parent     = Item;
-                    }) do
-                        Side.Tag[Property] = Value;
-                    end;
-
-                    if Side.Tag:FindFirstChild("ShadowText") then Side.Tag.ShadowText.Text = "No Value"; end;
+                if Side.Num then
+                    Meta.Maid[Item] = Meta.Maid[Item] or Meta.Bundle();
+                    Meta.Maid[Item].Conns.Num = Meta.Maid[Item].Conns.Num or Side.Num:GetPropertyChangedSignal("Text"):Connect(Side.Refresh);
                 end;
             end;
         end;
@@ -110,15 +100,63 @@ for Name, Side in pairs(Meta.Sides) do
 
     Meta.Maid[Name .. "Added"]   = Side.Frame.ChildAdded:Connect(function() task.defer(Side.Refresh); end);
     Meta.Maid[Name .. "Removed"] = Side.Frame.ChildRemoved:Connect(function(Child) Meta.Maid[Child] = nil; task.defer(Side.Refresh); end);
-    Meta.Maid[Name .. "Cleanup"] = function()
-        for _, Item in ipairs(Side.Frame:GetChildren()) do
-            if Item:FindFirstChild("EMPTY") then Item.EMPTY:Destroy(); end;
-        end;
-
-        Side.Text:Destroy();
-    end;
+    Meta.Maid[Name .. "Cleanup"] = function() Side.Text:Destroy(); end;
 
     Side.Refresh();
+end;
+
+for Name, Grid in pairs(Meta.Grids) do
+    Grid.Frame = Meta.Sides[Name] and Meta.Sides[Name].Frame or Meta.UI;
+
+    for _, Step in ipairs(Grid.Path) do
+        Grid.Frame = Grid.Frame and Grid.Frame:WaitForChild(Step, 3);
+    end;
+
+    if not Grid.Frame then
+        warn("Failed to find grid", Name);
+    else
+        Grid.Tags = setmetatable({}, { __mode = "k" });
+
+        Grid.Apply = function(Item)
+            if not Item:IsA("GuiObject") or not Item:FindFirstChild("Rarity") then return; end;
+
+            Grid.Value      = Meta.Lookup[Item.Name];
+            Grid.Flair      = Item:FindFirstChild("ItemName") and Item.ItemName:FindFirstChild("FlairText");
+                        Grid.Untradable = Grid.Flair and (Grid.Flair.Text == "VIP" or Grid.Flair.Text == "Clan Reward" or Grid.Flair.Text == "Prestige Reward");
+            Grid.Tag        = Grid.Tags[Item];
+
+            if not Grid.Tag or not Grid.Tag.Parent then
+                Grid.Tag        = Item.Rarity:Clone();
+                Grid.Tags[Item] = Grid.Tag;
+            end;
+
+            if Grid.Flair then
+                Meta.Maid[Item] = Meta.Maid[Item] or Meta.Bundle();
+                Meta.Maid[Item].Conns.Flair = Meta.Maid[Item].Conns.Flair or Grid.Flair:GetPropertyChangedSignal("Text"):Connect(function() Grid.Apply(Item); end);
+            end;
+
+            for Property, Value in pairs({
+                Name       = "";
+                Position   = UDim2.new(0.5, 0, 0.100000001, 0);
+                Visible    = true;
+                TextColor3 = Grid.Untradable and Color3.fromRGB(255, 140, 0) or Grid.Value and Color3.fromRGB(0, 255, 0) or Color3.fromRGB(255, 0, 0);
+                Text       = Grid.Untradable and "Untradable" or Grid.Value and (Grid.Value .. " Value") or "No Value";
+                Parent     = Item;
+            }) do
+                Grid.Tag[Property] = Value;
+            end;
+
+            if Grid.Tag:FindFirstChild("ShadowText") then Grid.Tag.ShadowText.Text = Grid.Tag.Text; end;
+        end;
+
+        Meta.Maid[Name .. "Grid"]        = Grid.Frame.ChildAdded:Connect(function(Item) task.defer(Grid.Apply, Item); end);
+        Meta.Maid[Name .. "GridRemoved"] = Grid.Frame.ChildRemoved:Connect(function(Item) Meta.Maid[Item] = nil; end);
+        Meta.Maid[Name .. "GridCleanup"] = function()
+            for _, Tag in pairs(Grid.Tags) do Tag:Destroy(); end;
+        end;
+
+        for _, Item in ipairs(Grid.Frame:GetChildren()) do Grid.Apply(Item); end;
+    end;
 end;
 
 print"Made by luvq2"
