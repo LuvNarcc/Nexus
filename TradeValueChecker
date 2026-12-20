@@ -1,0 +1,124 @@
+--[[
+
+    Trade value checker for Assassin!
+    Made by @luvq2 on Discord
+
+    Any issues with the script just report it to me ill fix it probably
+
+]]
+
+if _G.Cleanup then pcall(_G.Cleanup); end;
+
+local Meta = {
+    Services = setmetatable({}, { __index = function(T, Name) rawset(T, Name, cloneref(game:GetService(Name))); return rawget(T, Name); end });
+    Lookup   = {};
+    Sides    = {
+        Offer   = { Input = "OfferInput";   Title = "Your Offer"; Label = "Offer Total: "   };
+        Receive = { Input = "ReceiveInput"; Title = "Receive";    Label = "Receive Total: " };
+    };
+};
+
+Meta.Maid = loadstring(game:HttpGet("https://raw.githubusercontent.com/LuvNarcc/Nexus/refs/heads/main/Maid.lua"))().new();
+Meta.Maid.Globals = function() _G.Cleanup = nil; end;
+_G.Cleanup = function() Meta.Maid:Destroy(); end;
+
+Meta.Loaded, Meta.Data = pcall(function() return Meta.Services.HttpService:JSONDecode(game:HttpGet("https://raw.githubusercontent.com/LuvNarcc/Nexus/refs/heads/main/Utils/AssassinValues.json")); end);
+if not Meta.Loaded then warn("Failed to load Assassin Values:", Meta.Data); Meta.Maid:Destroy(); return; end;
+
+for _, Category in pairs(Meta.Data) do
+    for _, Knife in ipairs(Category) do
+        Meta.Lookup[Knife.name] = tonumber(Knife.value);
+    end;
+end;
+
+Meta.TradeInfo = Meta.Services.Players.LocalPlayer.PlayerGui:WaitForChild("ScreenGui"):WaitForChild("UI"):WaitForChild("TradeScreen"):WaitForChild("Frame"):WaitForChild("TradeInfo");
+
+for Name, Side in pairs(Meta.Sides) do
+    Side.Holder = Meta.TradeInfo:FindFirstChild(Side.Input);
+    Side.Frame  = Side.Holder and Side.Holder:FindFirstChild("Frame");
+
+    for _, Object in ipairs(Meta.TradeInfo:GetDescendants()) do
+        if Object:IsA("TextLabel") and Object.Text == Side.Title then
+            Side.TopBar = Object.Parent;
+            break;
+        end;
+    end;
+
+    if not Side.Frame or not Side.TopBar then
+        warn("Can't find inputs for", Name, "| Frame:", Side.Frame, "| TopBar:", Side.TopBar);
+        Meta.Maid:Destroy();
+        return;
+    end;
+end;
+
+for Name, Side in pairs(Meta.Sides) do
+    Side.Text = Instance.new("TextLabel");
+
+    for Property, Value in pairs({
+        TextColor3             = Color3.fromRGB(0, 255, 0);
+        Font                   = Enum.Font.Legacy;
+        TextSize               = 18;
+        TextXAlignment         = Enum.TextXAlignment.Left;
+        Position               = UDim2.new(0.7, 0, 0.5, 0);
+        Size                   = UDim2.new(0.5, 0, 0.5, 0);
+        BackgroundTransparency = 1;
+        AnchorPoint            = Vector2.new(0.5, 0.5);
+        Text                   = Side.Label .. 0;
+        Parent                 = Side.TopBar;
+    }) do
+        Side.Text[Property] = Value;
+    end;
+
+    Side.Refresh = function()
+        Side.Total = 0;
+
+        for _, Item in ipairs(Side.Frame:GetChildren()) do
+            if Item:IsA("GuiObject") and Item.Name ~= "EMPTY" then
+                Side.Value = Meta.Lookup[Item.Name];
+                Side.Tag   = Item:FindFirstChild("EMPTY");
+                Side.Num   = Item:FindFirstChild("Num");
+                Side.Count = Side.Num and tonumber(Side.Num.Text:match("%d+")) or 1;
+                Side.Total += (Side.Value or 0) * Side.Count;
+
+                if Side.Num and not Meta.Maid[Item] then
+                    Meta.Maid[Item] = Side.Num:GetPropertyChangedSignal("Text"):Connect(Side.Refresh);
+                end;
+
+                if Side.Value and Side.Tag then
+                    Side.Tag:Destroy();
+                elseif not Side.Value and not Side.Tag and Item:FindFirstChild("Rarity") then
+                    Side.Tag = Item.Rarity:Clone();
+
+                    for Property, Value in pairs({
+                        Name       = "EMPTY";
+                        Position   = UDim2.new(0.5, 0, 0.100000001, 0);
+                        Visible    = true;
+                        TextColor3 = Color3.fromRGB(255, 0, 0);
+                        Text       = "No Value";
+                        Parent     = Item;
+                    }) do
+                        Side.Tag[Property] = Value;
+                    end;
+
+                    if Side.Tag:FindFirstChild("ShadowText") then Side.Tag.ShadowText.Text = "No Value"; end;
+                end;
+            end;
+        end;
+
+        Side.Text.Text = Side.Label .. Side.Total;
+    end;
+
+    Meta.Maid[Name .. "Added"]   = Side.Frame.ChildAdded:Connect(function() task.defer(Side.Refresh); end);
+    Meta.Maid[Name .. "Removed"] = Side.Frame.ChildRemoved:Connect(function(Child) Meta.Maid[Child] = nil; task.defer(Side.Refresh); end);
+    Meta.Maid[Name .. "Cleanup"] = function()
+        for _, Item in ipairs(Side.Frame:GetChildren()) do
+            if Item:FindFirstChild("EMPTY") then Item.EMPTY:Destroy(); end;
+        end;
+
+        Side.Text:Destroy();
+    end;
+
+    Side.Refresh();
+end;
+
+print"Made by luvq2"
