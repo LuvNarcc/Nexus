@@ -1,0 +1,4125 @@
+{
+  "Pets": [
+    {
+      "name": "Duckie",
+      "value": 100,
+      "demand": 6,
+      "rarity": 10,
+      "tier": "TIER 3 PETS"
+    },
+    {
+      "name": "Crimson Drake",
+      "value": 100,
+      "demand": 6,
+      "rarity": 10,
+      "tier": "TIER 3 PETS"
+    },
+    {
+      "name": "Birthday Cake",
+      "value": 55,
+      "demand": 6,
+      "rarity": 9,
+      "tier": "TIER 3 PETS"
+    },
+    {
+      "name": "Red Panda",
+      "value": 15,
+      "demand": 4,
+      "rarity": 7,
+      "tier": "TIER 3 PETS"
+    },
+    {
+      "name": "OMG",
+      "value": 40,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 3 PETS"
+    },
+    {
+      "name": "Choco Box",
+      "value": 10,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 3 PETS"
+    },
+    {
+      "name": "Robo Bunny",
+      "value": 10,
+      "demand": 4,
+      "rarity": 7,
+      "tier": "TIER 3 PETS"
+    },
+    {
+      "name": "Overspider",
+      "value": 8,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 2 PETS"
+    },
+    {
+      "name": "Bunny",
+      "value": 6,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 2 PETS"
+    },
+    {
+      "name": "Polly",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 PETS"
+    },
+    {
+      "name": "Candle Squid",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 PETS"
+    },
+    {
+      "name": "Coin Corgi",
+      "value": 2,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 PETS"
+    },
+    {
+      "name": "Bunny Doge",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Bat Buddy",
+      "value": 2,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Rainbow Phoenix",
+      "value": 1,
+      "demand": 3,
+      "rarity": 1,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Phoenix",
+      "value": 1,
+      "demand": 3,
+      "rarity": 1,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Overlord",
+      "value": 1,
+      "demand": 3,
+      "rarity": 1,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Ghostly Spirit",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Gingerbread Man",
+      "value": 2,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Octopus",
+      "value": 2,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Haunting Spirit",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Chupacabra",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Gingerbread Home",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Donkey",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Choco Bunny",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Pixel Duck",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Beach Ball",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Candy Pls",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Teddy",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Hot Air Balloon",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Pris",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Math Homework",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Ice Cream",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Candy Friend",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Basketball",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Cocoa Cat",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Gummy Monster",
+      "value": 1,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Toxic Phoenix",
+      "value": 1,
+      "demand": 3,
+      "rarity": 1,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Subspace Engram",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Turkey",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Snowy Axolotl",
+      "value": 1,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Starfish",
+      "value": 100,
+      "demand": 6,
+      "rarity": 10,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Void Hand",
+      "value": 35,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Handsome Heart",
+      "value": 55,
+      "demand": 6,
+      "rarity": 9,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Ice Phoenix",
+      "value": 30,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Holy Turkey",
+      "value": 35,
+      "demand": 5,
+      "rarity": 8,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "XOXO",
+      "value": 30,
+      "demand": 5,
+      "rarity": 8,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Hearty",
+      "value": 20,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Leprechaun",
+      "value": 22,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Flying Fortress",
+      "value": 15,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Strange Dog",
+      "value": 15,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Sharktooth",
+      "value": 12,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Rosa",
+      "value": 10,
+      "demand": 4,
+      "rarity": 7,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Fireworks",
+      "value": 8,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Storm",
+      "value": 8,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Wraith",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Purple Whelp",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Bald Eagle",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Emerald Dragon",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Crimson Eagle",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Desert King",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Raven",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Party Ball",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Edgy Boi",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Fluff Ball",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "The Guy",
+      "value": 5,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Boom Rocket",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Mech Falcon",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Ice Drake",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Reindeer",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Spring Sun",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Sentinel Falcon",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Spider Hoarde",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "5th Candle",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Eggsecution",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Mystic Undead",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Sapling Bud",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Ghosty",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Polar Pal",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Undead Ghoul",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Ghostly Knight",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Peppermint Pal",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Bunny Plush",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Vaporsaur",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Jetfox",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Cog Dog",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Coco Mimic",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Jester",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Songbird",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "The Best Gift",
+      "value": 4,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    }
+  ],
+  "Commons": [
+    {
+      "name": "Coal",
+      "value": 70,
+      "demand": 5,
+      "rarity": 8,
+      "tier": "TIER 3 COMMONS"
+    },
+    {
+      "name": "Sinister",
+      "value": 12,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 3 COMMONS"
+    },
+    {
+      "name": "Slime Eye",
+      "value": 10,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 3 COMMONS"
+    },
+    {
+      "name": "Kool-Aid",
+      "value": 10,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 3 COMMONS"
+    },
+    {
+      "name": "Spiderwebs",
+      "value": 8,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 3 COMMONS"
+    },
+    {
+      "name": "Egg",
+      "value": 6,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 3 COMMONS"
+    },
+    {
+      "name": "Clover",
+      "value": 6,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 3 COMMONS"
+    },
+    {
+      "name": "1000 Degree",
+      "value": 6,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 3 COMMONS"
+    },
+    {
+      "name": "Candy Cane",
+      "value": 6,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 3 COMMONS"
+    },
+    {
+      "name": "Nature",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Grass",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Artisan",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Aqua Green",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Candy Corn",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Meat",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Mummy",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Apple Cane",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Icicle",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Slush",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Sweet Fragment",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Pizza",
+      "value": 1,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Tofuu",
+      "value": 1,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Seedeng",
+      "value": 1,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Robo",
+      "value": 1,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Poke",
+      "value": 1,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Lemon",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 COMMONS"
+    },
+    {
+      "name": "Sour Spring",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Pastel Pink",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Pastel Green",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Pastel Red",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Frogs",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Crow",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 COMMONS"
+    }
+  ],
+  "Legendaries": [
+    {
+      "name": "Quantum",
+      "value": 50,
+      "demand": 6,
+      "rarity": 9,
+      "tier": "TIER 4 LEGENDARIES"
+    },
+    {
+      "name": "Violet Faberge",
+      "value": 40,
+      "demand": 4,
+      "rarity": 8,
+      "tier": "TIER 4 LEGENDARIES"
+    },
+    {
+      "name": "Planet",
+      "value": 35,
+      "demand": 5,
+      "rarity": 8,
+      "tier": "TIER 4 LEGENDARIES"
+    },
+    {
+      "name": "Tropical",
+      "value": 30,
+      "demand": 4,
+      "rarity": 7,
+      "tier": "TIER 4 LEGENDARIES"
+    },
+    {
+      "name": "Molten",
+      "value": 40,
+      "demand": 7,
+      "rarity": 8,
+      "tier": "TIER 3 LEGENDARIES"
+    },
+    {
+      "name": "MLG",
+      "value": 20,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 3 LEGENDARIES"
+    },
+    {
+      "name": "Haunted Eyes",
+      "value": 6,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 3 LEGENDARIES"
+    },
+    {
+      "name": "Faberge",
+      "value": 5,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 3 LEGENDARIES"
+    },
+    {
+      "name": "Sea Camo",
+      "value": 5,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 3 LEGENDARIES"
+    },
+    {
+      "name": "Berries",
+      "value": 5,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Cheer",
+      "value": 3,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Evil",
+      "value": 3,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Lapis",
+      "value": 3,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Candy Swirl",
+      "value": 3,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Zombie",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Festive Ninja",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Gingerbread",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Royal Faberge",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Skulls",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Spooked",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Epic Glow",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 LEGENDARIES"
+    },
+    {
+      "name": "Cherries",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Lollipop",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Winter Sky",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Plasma Candy",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Ghostly Cheer",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Fractured Soul",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Laser",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Seaside",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Bees",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Rainbow Dye",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Rainbow Loot",
+      "value": 2,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Turkey Time",
+      "value": 2,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Plasma Hex",
+      "value": 1,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Lantern Wisps",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Comet Shower",
+      "value": 1,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    }
+  ],
+  "Rares": [
+    {
+      "name": "Static",
+      "value": 120,
+      "demand": 6,
+      "rarity": 8,
+      "tier": "TIER 4 RARES"
+    },
+    {
+      "name": "Flakes",
+      "value": 70,
+      "demand": 5,
+      "rarity": 8,
+      "tier": "TIER 4 RARES"
+    },
+    {
+      "name": "Ornate",
+      "value": 30,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 4 RARES"
+    },
+    {
+      "name": "Spectrum",
+      "value": 45,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 3 RARES"
+    },
+    {
+      "name": "Space Buds",
+      "value": 20,
+      "demand": 6,
+      "rarity": 9,
+      "tier": "TIER 3 RARES"
+    },
+    {
+      "name": "Black Chroma",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 RARES"
+    },
+    {
+      "name": "Reaper",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 RARES"
+    },
+    {
+      "name": "Shiny Luck",
+      "value": 12,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 RARES"
+    },
+    {
+      "name": "Red Sparkle Time",
+      "value": 10,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 3 RARES"
+    },
+    {
+      "name": "Sparkle",
+      "value": 10,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 3 RARES"
+    },
+    {
+      "name": "Storm Clouds",
+      "value": 10,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 3 RARES"
+    },
+    {
+      "name": "Golden Hoof",
+      "value": 10,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Golem",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "L0AD1NG",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Fluffle",
+      "value": 5,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Radioactive",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Sun Stain",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Decadent Red",
+      "value": 3,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Frosting",
+      "value": 3,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Honeycomb",
+      "value": 3,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Jolly Blue",
+      "value": 3,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Jolly Green",
+      "value": 3,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Jolly Red",
+      "value": 3,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Blessed",
+      "value": 5,
+      "demand": 3,
+      "rarity": 7,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Super Sugar",
+      "value": 3,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Eyes",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Haunted",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Iron Regal",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Noxious",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Spirit",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Cake Pop",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Cactus",
+      "value": 2,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Crystalline",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Green Glow",
+      "value": 1,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Holiday Fade",
+      "value": 1,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 RARES"
+    },
+    {
+      "name": "Fancy Metalic",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Cool Spring",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Deep Pastel",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Sour Cane",
+      "value": 1,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Awakened",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Fruit Fiesta",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Skull Graffitti",
+      "value": 2,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 RARES"
+    }
+  ],
+  "Exotics": [
+    {
+      "name": "Elegant Blade",
+      "value": 480,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 4 EXOTICS"
+    },
+    {
+      "name": "Gilded Hatchet",
+      "value": 175,
+      "demand": 6,
+      "rarity": 10,
+      "tier": "TIER 4 EXOTICS"
+    },
+    {
+      "name": "Skeleton King",
+      "value": 170,
+      "demand": 8,
+      "rarity": 8,
+      "tier": "TIER 4 EXOTICS"
+    },
+    {
+      "name": "Autumn Saber",
+      "value": 110,
+      "demand": 7,
+      "rarity": 8,
+      "tier": "TIER 4 EXOTICS"
+    },
+    {
+      "name": "Krampus",
+      "value": 90,
+      "demand": 6,
+      "rarity": 5,
+      "tier": "TIER 4 EXOTICS"
+    },
+    {
+      "name": "Spring Saber",
+      "value": 90,
+      "demand": 7,
+      "rarity": 7,
+      "tier": "TIER 4 EXOTICS"
+    },
+    {
+      "name": "Holiday Saber",
+      "value": 80,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 4 EXOTICS"
+    },
+    {
+      "name": "Anguish",
+      "value": 75,
+      "demand": 7,
+      "rarity": 6,
+      "tier": "TIER 4 EXOTICS"
+    },
+    {
+      "name": "Superfreeze",
+      "value": 75,
+      "demand": 7,
+      "rarity": 6,
+      "tier": "TIER 4 EXOTICS"
+    },
+    {
+      "name": "Nightmare",
+      "value": 70,
+      "demand": 7,
+      "rarity": 7,
+      "tier": "TIER 4 EXOTICS"
+    },
+    {
+      "name": "Gilded Luck",
+      "value": 65,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Corrupted Axe",
+      "value": 60,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Bat Scythe",
+      "value": 50,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Flame Mace",
+      "value": 50,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Lord Sinister",
+      "value": 50,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Lucky Blade",
+      "value": 50,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Soul",
+      "value": 40,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Holiday Blade",
+      "value": 35,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Candy Slayer",
+      "value": 35,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Bone Scythe",
+      "value": 30,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Steel Stinger",
+      "value": 30,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Dragon Breath",
+      "value": 30,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Mystic Slugger",
+      "value": 25,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Ultraviolet",
+      "value": 25,
+      "demand": 6,
+      "rarity": 4,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Electron",
+      "value": 20,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Possessed Axe",
+      "value": 20,
+      "demand": 6,
+      "rarity": 5,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Snowman Nose",
+      "value": 20,
+      "demand": 5,
+      "rarity": 8,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Linked",
+      "value": 20,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Frost King",
+      "value": 15,
+      "demand": 7,
+      "rarity": 5,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Earthen Staff",
+      "value": 15,
+      "demand": 4,
+      "rarity": 7,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Egg Claymore",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Electro Saw",
+      "value": 15,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Burger Blade",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Sinister Saber",
+      "value": 15,
+      "demand": 6,
+      "rarity": 5,
+      "tier": "TIER 3 EXOTICS"
+    },
+    {
+      "name": "Butcher Cookie",
+      "value": 10,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Dark Crystal",
+      "value": 10,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Faun",
+      "value": 8,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Fairy Axe",
+      "value": 8,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Crusher",
+      "value": 8,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Jolly Blade",
+      "value": 7,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Heart Pop",
+      "value": 6,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Vampire",
+      "value": 6,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Lion Dance",
+      "value": 6,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Firebrand",
+      "value": 6,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Solar Saber",
+      "value": 5,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Imp Trident",
+      "value": 5,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Gifted Blade",
+      "value": 5,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Naughty Blade",
+      "value": 5,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Peppermint Royal",
+      "value": 5,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Snowman Cone",
+      "value": 5,
+      "demand": 5,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Sunbringer",
+      "value": 5,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Batwing",
+      "value": 5,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Chainsaw",
+      "value": 5,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Impaler",
+      "value": 5,
+      "demand": 7,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Holly Splitter",
+      "value": 3,
+      "demand": 5,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Larry",
+      "value": 4,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Arcticalibur",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Cane Dagger",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Polar Kunai",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Pumpkin Dagger",
+      "value": 4,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Old Shovel",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Cosmo Katana",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Pine Dagger",
+      "value": 3,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Aqua Wisp",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Blue Pop",
+      "value": 3,
+      "demand": 3,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Cute Dagger",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Fungus",
+      "value": 3,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Infernal Cleaver",
+      "value": 3,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Red Pop",
+      "value": 3,
+      "demand": 3,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Shark Hook",
+      "value": 3,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Sweethorn",
+      "value": 3,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Undead Arm",
+      "value": 3,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "White Pop",
+      "value": 3,
+      "demand": 3,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Water Spear",
+      "value": 3,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Starlight",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Kunai",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Steampunk",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Faberge Trident",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Blossom Tessen",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Butterfly Knife",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Gem Berserker",
+      "value": 3,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Peppermint Poke",
+      "value": 3,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Grave Digger",
+      "value": 3,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Lunar Polearm",
+      "value": 3,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Parasite",
+      "value": 3,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Birthday Blade",
+      "value": 3,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Lucky Dagger",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Coal Cleaver",
+      "value": 2,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Leech",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Scifae",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Snow Scepter",
+      "value": 2,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Snow Slasher",
+      "value": 2,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Zombie Killer",
+      "value": 2,
+      "demand": 2,
+      "rarity": 3,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Arachnid Axe",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Blocky Blade",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Candy Kunai",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Cookie Cutter",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Cupid Sword",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Festive Pine",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Frigid Blade",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Fruit Kebab",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Holly Blade",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Jolly Bell",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Scorpion Stinger",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Seafoam",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Skull Spear",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Snow Crystal",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Spider Sickle",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Winter Tessen",
+      "value": 2,
+      "demand": 2,
+      "rarity": 2,
+      "tier": "TIER 2 EXOTICS"
+    },
+    {
+      "name": "Thorn",
+      "value": 50,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 3 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Wicked Polearm",
+      "value": 40,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Rose Calibur",
+      "value": 40,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Haunted Flail",
+      "value": 40,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 3 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Rabbit Sai",
+      "value": 35,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Flower Killer",
+      "value": 35,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Bone Axe",
+      "value": 35,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 3 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Neptune",
+      "value": 30,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 3 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Dark Arts",
+      "value": 25,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Cosmic Captain",
+      "value": 25,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Tooth",
+      "value": 25,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Supernova",
+      "value": 25,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Coal Maul",
+      "value": 25,
+      "demand": 7,
+      "rarity": 6,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Candle Halberd",
+      "value": 20,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Pot O' Gold",
+      "value": 20,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Sun Slayer",
+      "value": 15,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Wind Spear",
+      "value": 15,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Machete",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Prispop",
+      "value": 15,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Orinthian Axe",
+      "value": 15,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Rainbow God",
+      "value": 15,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Sapphire",
+      "value": 15,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Pool Noodle",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Antler",
+      "value": 12,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Ice Slasher",
+      "value": 12,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Rolling Pin",
+      "value": 12,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Gilded Greataxe",
+      "value": 25,
+      "demand": 7,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Captain's Hook",
+      "value": 12,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Scorched Battleaxe",
+      "value": 10,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Chill Faerie",
+      "value": 10,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Poison Core",
+      "value": 10,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Neutron",
+      "value": 10,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Hallow Axe",
+      "value": 8,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Fire Feather",
+      "value": 8,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Gravity Hammer",
+      "value": 8,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Molten Core",
+      "value": 8,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Violet Karambit",
+      "value": 60,
+      "demand": 6,
+      "rarity": 8,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Ban Hamar",
+      "value": 60,
+      "demand": 6,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Heartbreaker",
+      "value": 55,
+      "demand": 5,
+      "rarity": 8,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Harvest Blade",
+      "value": 50,
+      "demand": 5,
+      "rarity": 8,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Ghost Mace",
+      "value": 40,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Strange Blade",
+      "value": 40,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Void Tooth",
+      "value": 40,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Thornblade",
+      "value": 40,
+      "demand": 6,
+      "rarity": 8,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Candy Blade",
+      "value": 30,
+      "demand": 6,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Cupcake Trident",
+      "value": 30,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Shamrock",
+      "value": 30,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Leaf Dagger",
+      "value": 25,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Slayer",
+      "value": 25,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Vaporwave Scythe",
+      "value": 20,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Reaper Axe",
+      "value": 20,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Royal Egg",
+      "value": 20,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Rainbow Ninja",
+      "value": 20,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Cryoslice",
+      "value": 20,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Cupid",
+      "value": 15,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Pumpkin King",
+      "value": 15,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Bunny Bonk",
+      "value": 15,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Cookie Karambit",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Star Axe",
+      "value": 15,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Dawnstar",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Coco Cutter",
+      "value": 15,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Lucky Axe",
+      "value": 15,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Tailpipe",
+      "value": 15,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Golden Eagle",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Desert Jewel",
+      "value": 15,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Abyssal Spine",
+      "value": 15,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Abyssal Mace",
+      "value": 15,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Hex Scythe",
+      "value": 12,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Choco Bonk",
+      "value": 12,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Venomshank",
+      "value": 12,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Sky Lord",
+      "value": 12,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Gem",
+      "value": 12,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Undead Lord",
+      "value": 12,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Time Slicer",
+      "value": 12,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Spark",
+      "value": 12,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Elfscalibur",
+      "value": 10,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Liberator",
+      "value": 10,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Azure",
+      "value": 10,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Clown Bonk",
+      "value": 10,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Shadowbane",
+      "value": 10,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Edgy Blade",
+      "value": 10,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "2019 Blade",
+      "value": 10,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Mystic Falchion",
+      "value": 10,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Silent Night",
+      "value": 8,
+      "demand": 6,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Magma Lord",
+      "value": 8,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Cutlass",
+      "value": 8,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Cake Fork",
+      "value": 8,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Defender",
+      "value": 8,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Rainbow Legend",
+      "value": 8,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Bloom",
+      "value": 8,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Oaken Enforcer",
+      "value": 7,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Techno",
+      "value": 7,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Xmas-inator",
+      "value": 7,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Floof Katana",
+      "value": 7,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Blizzard",
+      "value": 7,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Ocean Blade",
+      "value": 6,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Crypto",
+      "value": 6,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Eggbeater",
+      "value": 6,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Jolly Slicer",
+      "value": 5,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 COMPETITIVE EXOTICS"
+    },
+    {
+      "name": "Techno Mace",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Ancient Steel",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Archangel",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Bandit",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Blossom Scimitar",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Chaos Axe",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Crescendo",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Dark Blade",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Dark Claw",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Doombringer",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Earthen Blade",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Emerald Knight",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Epic Blue",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Epic Red",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Faerie",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Fire Scimitar",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Flamebrand",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Frost Dragon",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Fury",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Gilded",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Hatchet",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Hunter",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Ice Dagger",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Ice Lord",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Lava Blade",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Misfortune",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Nemesis",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Noble Dagger",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Overseer",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Paladin",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Phantom",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Pharaoh",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Proton",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Ruby",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Shadow",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Slab Hammer",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Steel Maiden",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Striker",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Synergy",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Unicorn",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    },
+    {
+      "name": "Water Scimitar",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 EXOTICS"
+    }
+  ],
+  "Dreams": [
+    {
+      "name": "Void Champion",
+      "value": 1700,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 4 DREAMS"
+    },
+    {
+      "name": "Champion Axe II",
+      "value": 1000,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 4 DREAMS"
+    },
+    {
+      "name": "Champion Axe I",
+      "value": 1000,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 4 DREAMS"
+    },
+    {
+      "name": "Black Hole",
+      "value": 900,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 4 DREAMS"
+    },
+    {
+      "name": "Infernal Guardian",
+      "value": 800,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 4 DREAMS"
+    },
+    {
+      "name": "Phantom Cleaver",
+      "value": 125,
+      "demand": 6,
+      "rarity": 8,
+      "tier": "TIER 3 DREAMS"
+    },
+    {
+      "name": "Cryobeast",
+      "value": 100,
+      "demand": 7,
+      "rarity": 7,
+      "tier": "TIER 3 DREAMS"
+    },
+    {
+      "name": "Permafrost",
+      "value": 75,
+      "demand": 7,
+      "rarity": 7,
+      "tier": "TIER 3 DREAMS"
+    },
+    {
+      "name": "Frostbite",
+      "value": 60,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 DREAMS"
+    },
+    {
+      "name": "Neon Ancient",
+      "value": 60,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 2 DREAMS"
+    },
+    {
+      "name": "Northern Star",
+      "value": 55,
+      "demand": 7,
+      "rarity": 6,
+      "tier": "TIER 2 DREAMS"
+    },
+    {
+      "name": "Spirit Trident",
+      "value": 50,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 DREAMS"
+    },
+    {
+      "name": "Dreamwalker",
+      "value": 50,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 DREAMS"
+    },
+    {
+      "name": "Twisted",
+      "value": 50,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 2 DREAMS"
+    },
+    {
+      "name": "Cryopierce",
+      "value": 45,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 DREAMS"
+    },
+    {
+      "name": "Dark Commander",
+      "value": 40,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 DREAMS"
+    },
+    {
+      "name": "Magma",
+      "value": 30,
+      "demand": 6,
+      "rarity": 4,
+      "tier": "TIER 2 DREAMS"
+    },
+    {
+      "name": "Northern Blade",
+      "value": 25,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 DREAMS"
+    },
+    {
+      "name": "Aqua Knight",
+      "value": 20,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 DREAMS"
+    },
+    {
+      "name": "Water Demon",
+      "value": 25,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Illumina",
+      "value": 15,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Ethereal Egg",
+      "value": 15,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Queen of Hearts",
+      "value": 12,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "The Banisher",
+      "value": 12,
+      "demand": 5,
+      "rarity": 4,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Demonheart",
+      "value": 10,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Gourd Guardian",
+      "value": 10,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Avalanche",
+      "value": 8,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Darkheart",
+      "value": 8,
+      "demand": 3,
+      "rarity": 2,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Vine",
+      "value": 8,
+      "demand": 1,
+      "rarity": 2,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Runic Blade",
+      "value": 8,
+      "demand": 1,
+      "rarity": 2,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Wendigo",
+      "value": 8,
+      "demand": 1,
+      "rarity": 2,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Rainbow Saber",
+      "value": 7,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Elegant Saber",
+      "value": 5,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Okami Striker",
+      "value": 5,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 DREAMS"
+    },
+    {
+      "name": "Legend Hammer",
+      "value": 5,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 DREAMS"
+    }
+  ],
+  "Mythics": [
+    {
+      "name": "Champion Blade",
+      "value": 1100,
+      "demand": 6,
+      "rarity": 8,
+      "tier": "TIER 4 MYTHICS"
+    },
+    {
+      "name": "Wyvern Slayer",
+      "value": 330,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 4 MYTHICS"
+    },
+    {
+      "name": "Comet",
+      "value": 300,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 4 MYTHICS"
+    },
+    {
+      "name": "Competitor Blade",
+      "value": 250,
+      "demand": 7,
+      "rarity": 6,
+      "tier": "TIER 4 MYTHICS"
+    },
+    {
+      "name": "Competitor Blade II",
+      "value": 240,
+      "demand": 7,
+      "rarity": 6,
+      "tier": "TIER 4 MYTHICS"
+    },
+    {
+      "name": "Glorious Axe",
+      "value": 200,
+      "demand": 7,
+      "rarity": 7,
+      "tier": "TIER 4 MYTHICS"
+    },
+    {
+      "name": "Rainbow Nova",
+      "value": 150,
+      "demand": 4,
+      "rarity": 6,
+      "tier": "TIER 4 MYTHICS"
+    },
+    {
+      "name": "Holy Guardian",
+      "value": 150,
+      "demand": 8,
+      "rarity": 6,
+      "tier": "TIER 4 MYTHICS"
+    },
+    {
+      "name": "Astral Prince",
+      "value": 120,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 4 MYTHICS"
+    },
+    {
+      "name": "Hearth",
+      "value": 100,
+      "demand": 8,
+      "rarity": 7,
+      "tier": "TIER 3 MYTHICS"
+    },
+    {
+      "name": "Cybershot",
+      "value": 80,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 3 MYTHICS"
+    },
+    {
+      "name": "Grim Scythe",
+      "value": 80,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 MYTHICS"
+    },
+    {
+      "name": "Royal Dagger",
+      "value": 75,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 3 MYTHICS"
+    },
+    {
+      "name": "Fragile Heart",
+      "value": 60,
+      "demand": 5,
+      "rarity": 7,
+      "tier": "TIER 3 MYTHICS"
+    },
+    {
+      "name": "Ornamace",
+      "value": 50,
+      "demand": 7,
+      "rarity": 8,
+      "tier": "TIER 3 MYTHICS"
+    },
+    {
+      "name": "Endofrost",
+      "value": 45,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 3 MYTHICS"
+    },
+    {
+      "name": "Water Elemental",
+      "value": 30,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 3 MYTHICS"
+    },
+    {
+      "name": "Fire Elemental",
+      "value": 25,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 3 MYTHICS"
+    },
+    {
+      "name": "Festive Scythe",
+      "value": 20,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Rocket",
+      "value": 20,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Blitzen's Hammer",
+      "value": 10,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Wind Elemental",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Seraph",
+      "value": 15,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Cryoshard",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Toxic Battleaxe",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Freezendo",
+      "value": 15,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Earth Elemental",
+      "value": 12,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Rainbowseer",
+      "value": 12,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Joy",
+      "value": 10,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Mortician",
+      "value": 10,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Black Widow",
+      "value": 10,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Seer Warrior",
+      "value": 10,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Ice Ancient",
+      "value": 10,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 2 MYTHICS"
+    },
+    {
+      "name": "Grimbat",
+      "value": 8,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Heart Shredder",
+      "value": 7,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Spectre",
+      "value": 6,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Frigid Flambeau",
+      "value": 6,
+      "demand": 5,
+      "rarity": 6,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Winter Prince",
+      "value": 5,
+      "demand": 6,
+      "rarity": 5,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Grim Easter",
+      "value": 5,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "RGB Keyboard",
+      "value": 5,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Hex Potion",
+      "value": 5,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Oblivion",
+      "value": 5,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Easter Valkyrie",
+      "value": 5,
+      "demand": 4,
+      "rarity": 5,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Clover Chakram",
+      "value": 4,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Faberge Wand",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Rocket Pop",
+      "value": 4,
+      "demand": 4,
+      "rarity": 3,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Spring Chakram",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Stone Ancient",
+      "value": 4,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Blizzard Berserker",
+      "value": 4,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Cupid Star",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Gem Paladin",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Radiant Star",
+      "value": 4,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Spike Mace",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Lava Lord",
+      "value": 4,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Snow Shuriken",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Digital Berserker",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Plague Hunter",
+      "value": 4,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Grand Tree",
+      "value": 4,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Hellsaw",
+      "value": 4,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Infected Scythe",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Jade Chakram",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Nutty Hammer",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Present Hammer",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Summer Sundae",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Cookie Claw",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Count Bokula",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Xmas Fuse",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Techno Axe",
+      "value": 2,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Heart Blade",
+      "value": 170,
+      "demand": 6,
+      "rarity": 8,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Swirly Mint",
+      "value": 80,
+      "demand": 7,
+      "rarity": 8,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Inferno",
+      "value": 70,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Turkey Carver",
+      "value": 70,
+      "demand": 7,
+      "rarity": 8,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Shuriken",
+      "value": 60,
+      "demand": 7,
+      "rarity": 8,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Ghostwalker",
+      "value": 45,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Fusion Wand",
+      "value": 35,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Windforce",
+      "value": 30,
+      "demand": 6,
+      "rarity": 7,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Techno Trident",
+      "value": 15,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Cherry Knight",
+      "value": 15,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Time Commander",
+      "value": 12,
+      "demand": 6,
+      "rarity": 6,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Rainbow Goop",
+      "value": 10,
+      "demand": 5,
+      "rarity": 5,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Armor Eye",
+      "value": 6,
+      "demand": 1,
+      "rarity": 3,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Dark Age",
+      "value": 5,
+      "demand": 1,
+      "rarity": 2,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Flame Thrower",
+      "value": 5,
+      "demand": 1,
+      "rarity": 2,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Imp",
+      "value": 5,
+      "demand": 1,
+      "rarity": 2,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Jade Maiden",
+      "value": 5,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Void",
+      "value": 5,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Duality",
+      "value": 4,
+      "demand": 1,
+      "rarity": 2,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Onyx",
+      "value": 4,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Sakura",
+      "value": 4,
+      "demand": 1,
+      "rarity": 2,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Beam Core",
+      "value": 4,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Dark Horse",
+      "value": 4,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Energy Slicer",
+      "value": 4,
+      "demand": 1,
+      "rarity": 2,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Fang",
+      "value": 4,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Behemoth",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Cosmic Eye",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Elemental Scimitar",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Enchanted Jade",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Obsidian Lord",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Plasma Slayer",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Spider",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Tech Slicer",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Vortex",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    },
+    {
+      "name": "Wrath",
+      "value": 3,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 MYTHICS"
+    }
+  ]
+}
