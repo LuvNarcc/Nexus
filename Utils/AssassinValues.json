@@ -629,6 +629,349 @@
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Buncup",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Greg",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Globe",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Portal Demon",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Pumpkin Head",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Snow Dude",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Snow Globe",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Stocking Cat",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Xmas Teddy",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Wizard Frog",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Lucky Neko",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Tiger Cub",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Love Letter",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Chonk Bunny",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "MallowBun",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Chocolate Bar",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Moth",
+      "value": 3,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Security Drone",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Mr. Hat",
+      "value": 3,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Lantern",
+      "value": 3,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Chick Hatchling",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Soul Spirits",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Pumpkin Friend",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Gingerbread Pal",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Festive Penguin",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Choctopus",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Cold Companions",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Chester",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Skelly",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Astrolotl",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Pail Pal",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Plague Drone",
+      "value": 1,
+      "demand": 2,
+      "rarity": 1,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Pirate Ship",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "RIP",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Robo Pal",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Swirly",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Mushy",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Lava Seal",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Pumpkin Plush",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Snow Pal",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Toy Train",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Wreath",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Sleigh",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Mr. Bell",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "G00D B0Y",
+      "value": 1,
+      "demand": 2,
+      "rarity": 1,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Turtle",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Cat",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Ufo",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 PETS"
+    },
+    {
+      "name": "Penguin",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 PETS"
     }
   ],
   "Commons": [
@@ -854,6 +1197,741 @@
       "value": 1,
       "demand": 3,
       "rarity": 5,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Ribbons",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Raspberry Rush",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Jawbreaker",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Snowy Friend",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Diva",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Metallic Snow",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Jolly Trees",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Tentacle",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Pup",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Melon Seeds",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Moon",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Eerie",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Bats",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Witch",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Treat",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Soft Flakes",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Wrapped",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Naughty List",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Pink Cane",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Jolly Bells",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Cool Clover",
+      "value": 1,
+      "demand": 3,
+      "rarity": 5,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Juice",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Robin Eggs",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Summer Lights",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Bowling",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Gum Bubbles",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Red Nosed",
+      "value": 1,
+      "demand": 4,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Mistletoe",
+      "value": 1,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Gingerbread Face",
+      "value": 1,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Present",
+      "value": 1,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Chimney",
+      "value": 1,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Snowball",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Snowfall",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Elf Cheer",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Santa Delivery",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Gingerbros",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Pink Tech",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Shade Watcher",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Carved Pumpkins",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Gnomies",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Monster Mouth",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Midnight Moon",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Winter Fog",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Mystery Gift",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Tangled",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Candle",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Chocolate Chip",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "AYE NO CAP",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Branches",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Candy Bar",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Boo",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Gourd",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Pirate",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Creamsicle",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Red",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Blue",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Yellow",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Purple",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Green",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Orange",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Pink",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Medic",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Sunrise",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Trunk",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Cow",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Diamond Plate",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Pebble",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Zebra",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Burn",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Pearl",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Metallic Fade",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Green Rush",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Deep Orange",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Prism",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Roughed",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Hardened",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Ice",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Marble",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Wanwood",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Damascus",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Binary",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Edged",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Poison",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Shark",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Viper",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Sand",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Water",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Sparkle Time",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Polar",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Diy",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Kitty",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Ghoul",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Midnight",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Pitch Black",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Tally",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Energy Fade",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Caustic",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Slime",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Garnet",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Bananas",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Gold Foil",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Cloudy",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Sheep",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "Bear",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 COMMONS"
+    },
+    {
+      "name": "AI",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
       "tier": "TIER 1 COMMONS"
     }
   ],
@@ -1108,6 +2186,580 @@
       "value": 1,
       "demand": 4,
       "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Rainbow Sno",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Energy Spark",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Arachnid",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Cauldron",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Hallow Eve",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Dapper Snowman",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Bloxmas",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Luminous",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Cavern",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Void Vision",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Spooky Camo",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Spring Sunrise",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Ladybugs",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Jellybeans",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Tactical Spook",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Cryo",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Decorated Tree",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Wonderland",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Motherboard",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Broken Mirror",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Skelly Fossil",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Chained",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Mint Bark",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Starfall",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Fireplace",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Luna",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Depths",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Ghastly",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Palms",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Flamingo",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Rising Spring",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Pastel Shatter",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Carrots",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Sugar Cosmo",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Sweetcake",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Sundae",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Santa Suit",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Fresh Meat",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Hallowshock",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Monster Mash",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Frost Fire",
+      "value": 1,
+      "demand": 6,
+      "rarity": 5,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Gilded Noel",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Northern Lights",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Coaster",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Neon Skates",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Gingerbread House",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Smoulder",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Grime",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Infrared",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Chroma Webs",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Lightning",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Volt",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Omega",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Bombastic",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Stained",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Toon",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Digital Red",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Lava Core",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Alien",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "King of Hearts",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Frigid",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Galaxy",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Refract",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Rainbow Plasma",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Ecto",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Infernus",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Dark Marble",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Graffiti",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Camo",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Chaos Marble",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Rainbow Leopard",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Purple Marble",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Ultra",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Rose Foil",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Opal",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Watermelon",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Violet Volt",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Smudge",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Rose",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Jellyfish",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Treasure",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 LEGENDARIES"
+    },
+    {
+      "name": "Rainbow",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
       "tier": "TIER 1 LEGENDARIES"
     }
   ],
@@ -1405,6 +3057,902 @@
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Dark Eve",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Frozen Solid",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Blue Light",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Good Glow",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Popsicle",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Golazo",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Chocolate",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Butterflies",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Dracula",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Brainz",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Black Cat",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Werewolf",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Lime",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Sour Sugar",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Chilling Ice",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Little Helpers",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Treats",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Starry",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Toys",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Good",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Emergence",
+      "value": 1,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Planetary",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Tropical Scribble",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Lantern Bugs",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Green Zebra",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Arcade",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Eggtastic",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Flutter",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Carrot",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Opal Dye",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Spring Showers",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Peeps",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Santa Deco",
+      "value": 3,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Nutcracker",
+      "value": 3,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Sugar Plum",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Ice Skate",
+      "value": 4,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Hot Chocolate",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Shattered Bauble",
+      "value": 3,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Frozen Flake",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Vibrant Wrapping",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Tree Wrapping",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Jolly Wrapping",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Hacker",
+      "value": 2,
+      "demand": 4,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Growth",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Spooky Lantern",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Vampiric",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Skelly Heart",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Yeti",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Wreaths",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Toy Bricks",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Nougat",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Jingle Bells",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Tendrils",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Bone",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Door",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Hypnosis",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Gravestone",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Sandcastle",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Pixel Bee",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Spring Swirls",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Pastel Fade",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Green Plaid",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Pink Plaid",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Orange Plaid",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Eggy Bunch",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Jade Tiger",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Bonbon",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Candy Hearts",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Sugarburst",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Lovely Gift",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Luxury",
+      "value": 2,
+      "demand": 3,
+      "rarity": 4,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Gem Acolyte",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Frost Aura",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Cookie Treats",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Hot Cocoa",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Green Sweater",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Purple Sweater",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Red Sweater",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Pixel Zombie",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Pumpkin Ornate",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Specter",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Spooky Neon",
+      "value": 2,
+      "demand": 3,
+      "rarity": 3,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Chill",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Illusion",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Checkers",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Focus",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Emerald Glow",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Aquarius",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Scratch",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Sourpatch",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Pop",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Bubblegum",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Reptile",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Tiger",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Colors",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Money",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Frost",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Hippie",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Waves",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Ocean",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Wisps",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Swirls",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Aura",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Metal Tint",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Iridescent",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Ultra Digital",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Corrosion",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Neon",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Indy",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Solar",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Joker",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Grey Fade",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Hazard",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Amethyst",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Adurite",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Dark Matter",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Fruit Punch",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Ultra Blue",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Rainbow Static",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Cosmic Rust",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Bluesteel",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Blaze",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Draconic",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Neon Koi",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Blastoff",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Breakfast",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Clown",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
+    },
+    {
+      "name": "Key",
+      "value": 1,
+      "demand": 1,
+      "rarity": 1,
+      "tier": "TIER 1 RARES"
     }
   ],
   "Exotics": [
@@ -1446,7 +3994,7 @@
     {
       "name": "Spring Saber",
       "value": 90,
-      "demand": 7,
+      "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 EXOTICS"
     },
@@ -1606,7 +4154,7 @@
     },
     {
       "name": "Frost King",
-      "value": 15,
+      "value": 12,
       "demand": 7,
       "rarity": 5,
       "tier": "TIER 3 EXOTICS"
@@ -2428,441 +4976,441 @@
       "value": 60,
       "demand": 6,
       "rarity": 8,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 4 BUNDLES"
     },
     {
       "name": "Ban Hamar",
       "value": 60,
       "demand": 6,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 4 BUNDLES"
     },
     {
       "name": "Heartbreaker",
       "value": 55,
       "demand": 5,
       "rarity": 8,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 4 BUNDLES"
     },
     {
       "name": "Harvest Blade",
       "value": 50,
       "demand": 5,
       "rarity": 8,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 4 BUNDLES"
     },
     {
       "name": "Ghost Mace",
       "value": 40,
       "demand": 6,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 4 BUNDLES"
     },
     {
       "name": "Strange Blade",
       "value": 40,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 4 BUNDLES"
     },
     {
       "name": "Void Tooth",
       "value": 40,
       "demand": 6,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 4 BUNDLES"
     },
     {
       "name": "Thornblade",
       "value": 40,
       "demand": 6,
       "rarity": 8,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 4 BUNDLES"
     },
     {
       "name": "Candy Blade",
       "value": 30,
       "demand": 6,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Cupcake Trident",
       "value": 30,
       "demand": 6,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Shamrock",
       "value": 30,
       "demand": 6,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Leaf Dagger",
       "value": 25,
       "demand": 6,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Slayer",
       "value": 25,
       "demand": 6,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Vaporwave Scythe",
       "value": 20,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Reaper Axe",
       "value": 20,
       "demand": 6,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Royal Egg",
       "value": 20,
       "demand": 5,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Rainbow Ninja",
       "value": 20,
       "demand": 5,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Cryoslice",
       "value": 20,
       "demand": 6,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Cupid",
       "value": 15,
       "demand": 5,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Pumpkin King",
       "value": 15,
       "demand": 6,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Bunny Bonk",
       "value": 15,
       "demand": 6,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 3 BUNDLES"
     },
     {
       "name": "Cookie Karambit",
       "value": 15,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Star Axe",
       "value": 15,
       "demand": 6,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Dawnstar",
       "value": 15,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Coco Cutter",
       "value": 15,
       "demand": 5,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Lucky Axe",
       "value": 15,
       "demand": 6,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Tailpipe",
       "value": 15,
       "demand": 6,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Golden Eagle",
       "value": 15,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Desert Jewel",
       "value": 15,
       "demand": 5,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Abyssal Spine",
       "value": 15,
       "demand": 5,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Abyssal Mace",
       "value": 15,
       "demand": 6,
       "rarity": 7,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Hex Scythe",
       "value": 12,
       "demand": 6,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Choco Bonk",
       "value": 12,
       "demand": 6,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Venomshank",
       "value": 12,
       "demand": 6,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 2 BUNDLES"
     },
     {
       "name": "Sky Lord",
       "value": 12,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Gem",
       "value": 12,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Undead Lord",
       "value": 12,
       "demand": 6,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Time Slicer",
       "value": 12,
       "demand": 6,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Spark",
       "value": 12,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Elfscalibur",
       "value": 10,
       "demand": 6,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Liberator",
       "value": 10,
       "demand": 5,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Azure",
       "value": 10,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Clown Bonk",
       "value": 10,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Shadowbane",
       "value": 10,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Edgy Blade",
       "value": 10,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "2019 Blade",
       "value": 10,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Mystic Falchion",
       "value": 10,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Silent Night",
       "value": 8,
       "demand": 6,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Magma Lord",
       "value": 8,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Cutlass",
       "value": 8,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Cake Fork",
       "value": 8,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Defender",
       "value": 8,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Rainbow Legend",
       "value": 8,
       "demand": 5,
       "rarity": 6,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Bloom",
       "value": 8,
       "demand": 4,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Oaken Enforcer",
       "value": 7,
       "demand": 5,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Techno",
       "value": 7,
       "demand": 5,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Xmas-inator",
       "value": 7,
       "demand": 5,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Floof Katana",
       "value": 7,
       "demand": 5,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Blizzard",
       "value": 7,
       "demand": 5,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Ocean Blade",
       "value": 6,
       "demand": 5,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Crypto",
       "value": 6,
       "demand": 5,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Eggbeater",
       "value": 6,
       "demand": 5,
       "rarity": 5,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Jolly Slicer",
       "value": 5,
       "demand": 4,
       "rarity": 4,
-      "tier": "TIER 1 COMPETITIVE EXOTICS"
+      "tier": "TIER 1 BUNDLES"
     },
     {
       "name": "Techno Mace",
@@ -3162,7 +5710,7 @@
     },
     {
       "name": "Champion Axe II",
-      "value": 1000,
+      "value": 900,
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 DREAMS"
@@ -3479,7 +6027,7 @@
     },
     {
       "name": "Grim Scythe",
-      "value": 80,
+      "value": 75,
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 3 MYTHICS"
