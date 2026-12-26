@@ -3,6 +3,7 @@
     {
       "name": "Duckie",
       "value": 120,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 10,
       "tier": "TIER 3 PETS"
@@ -10,6 +11,7 @@
     {
       "name": "Crimson Drake",
       "value": 120,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 10,
       "tier": "TIER 3 PETS"
@@ -17,6 +19,7 @@
     {
       "name": "Birthday Cake",
       "value": 60,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 9,
       "tier": "TIER 3 PETS"
@@ -24,6 +27,7 @@
     {
       "name": "Red Panda",
       "value": 15,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 7,
       "tier": "TIER 3 PETS"
@@ -31,6 +35,7 @@
     {
       "name": "OMG",
       "value": 40,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 3 PETS"
@@ -38,6 +43,7 @@
     {
       "name": "Choco Box",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 3 PETS"
@@ -45,6 +51,7 @@
     {
       "name": "Robo Bunny",
       "value": 10,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 7,
       "tier": "TIER 3 PETS"
@@ -52,6 +59,7 @@
     {
       "name": "Overspider",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 7,
       "tier": "TIER 3 PETS"
@@ -59,6 +67,7 @@
     {
       "name": "Bunny",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 7,
       "tier": "TIER 3 PETS"
@@ -66,6 +75,7 @@
     {
       "name": "Polly",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 3 PETS"
@@ -73,6 +83,7 @@
     {
       "name": "Candle Squid",
       "value": 2,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -80,6 +91,7 @@
     {
       "name": "Coin Corgi",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -87,6 +99,7 @@
     {
       "name": "Bunny Doge",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 3 PETS"
@@ -94,6 +107,7 @@
     {
       "name": "Bat Buddy",
       "value": 2,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -101,6 +115,7 @@
     {
       "name": "Rainbow Phoenix",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 1,
       "tier": "TIER 3 PETS"
@@ -108,6 +123,7 @@
     {
       "name": "Phoenix",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 1,
       "tier": "TIER 3 PETS"
@@ -115,6 +131,7 @@
     {
       "name": "Overlord",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 1,
       "tier": "TIER 3 PETS"
@@ -122,6 +139,7 @@
     {
       "name": "Ghostly Spirit",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -129,6 +147,7 @@
     {
       "name": "Gingerbread Man",
       "value": 2,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -136,6 +155,7 @@
     {
       "name": "Octopus",
       "value": 2,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -143,6 +163,7 @@
     {
       "name": "Haunting Spirit",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -150,6 +171,7 @@
     {
       "name": "Chupacabra",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -157,6 +179,7 @@
     {
       "name": "Gingerbread Home",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -164,6 +187,7 @@
     {
       "name": "Donkey",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -171,6 +195,7 @@
     {
       "name": "Choco Bunny",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -178,6 +203,7 @@
     {
       "name": "Pixel Duck",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -185,6 +211,7 @@
     {
       "name": "Beach Ball",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -192,6 +219,7 @@
     {
       "name": "Candy Pls",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -199,6 +227,7 @@
     {
       "name": "Teddy",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -206,6 +235,7 @@
     {
       "name": "Hot Air Balloon",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -213,6 +243,7 @@
     {
       "name": "Pris",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -220,6 +251,7 @@
     {
       "name": "Math Homework",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -227,6 +259,7 @@
     {
       "name": "Ice Cream",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -234,6 +267,7 @@
     {
       "name": "Candy Friend",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -241,6 +275,7 @@
     {
       "name": "Basketball",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -248,6 +283,7 @@
     {
       "name": "Cocoa Cat",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -255,6 +291,7 @@
     {
       "name": "Gummy Monster",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 1,
       "tier": "TIER 3 PETS"
@@ -262,6 +299,7 @@
     {
       "name": "Toxic Phoenix",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 1,
       "tier": "TIER 3 PETS"
@@ -269,6 +307,7 @@
     {
       "name": "Subspace Engram",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -276,6 +315,7 @@
     {
       "name": "Turkey",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -283,6 +323,7 @@
     {
       "name": "Snowy Axolotl",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -290,6 +331,7 @@
     {
       "name": "Starfish",
       "value": 100,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 10,
       "tier": "TIER 3 PETS"
@@ -297,6 +339,7 @@
     {
       "name": "Void Hand",
       "value": 50,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 8,
       "tier": "TIER 3 PETS"
@@ -304,6 +347,7 @@
     {
       "name": "Handsome Heart",
       "value": 60,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 9,
       "tier": "TIER 3 PETS"
@@ -311,6 +355,7 @@
     {
       "name": "Ice Phoenix",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 8,
       "tier": "TIER 3 PETS"
@@ -318,6 +363,7 @@
     {
       "name": "Holy Turkey",
       "value": 40,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 9,
       "tier": "TIER 3 PETS"
@@ -325,6 +371,7 @@
     {
       "name": "XOXO",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 8,
       "tier": "TIER 3 PETS"
@@ -332,6 +379,7 @@
     {
       "name": "Hearty",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 3 PETS"
@@ -339,6 +387,7 @@
     {
       "name": "Leprechaun",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 3 PETS"
@@ -346,6 +395,7 @@
     {
       "name": "Flying Fortress",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 3 PETS"
@@ -353,6 +403,7 @@
     {
       "name": "Strange Dog",
       "value": 15,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 7,
       "tier": "TIER 3 PETS"
@@ -360,6 +411,7 @@
     {
       "name": "Sharktooth",
       "value": 12,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 3 PETS"
@@ -367,6 +419,7 @@
     {
       "name": "Rosa",
       "value": 12,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 3 PETS"
@@ -374,6 +427,7 @@
     {
       "name": "Fireworks",
       "value": 10,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -381,6 +435,7 @@
     {
       "name": "Storm",
       "value": 10,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -388,6 +443,7 @@
     {
       "name": "Wraith",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -395,6 +451,7 @@
     {
       "name": "Purple Whelp",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -402,6 +459,7 @@
     {
       "name": "Bald Eagle",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -409,6 +467,7 @@
     {
       "name": "Emerald Dragon",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -416,6 +475,7 @@
     {
       "name": "Crimson Eagle",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -423,6 +483,7 @@
     {
       "name": "Desert King",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -430,6 +491,7 @@
     {
       "name": "Raven",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -437,6 +499,7 @@
     {
       "name": "Party Ball",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -444,6 +507,7 @@
     {
       "name": "Edgy Boi",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -451,6 +515,7 @@
     {
       "name": "Fluff Ball",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -458,6 +523,7 @@
     {
       "name": "The Guy",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -465,6 +531,7 @@
     {
       "name": "Boom Rocket",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -472,6 +539,7 @@
     {
       "name": "Mech Falcon",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -479,6 +547,7 @@
     {
       "name": "Ice Drake",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -486,6 +555,7 @@
     {
       "name": "Reindeer",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -493,6 +563,7 @@
     {
       "name": "Spring Sun",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -500,6 +571,7 @@
     {
       "name": "Sentinel Falcon",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -507,6 +579,7 @@
     {
       "name": "Spider Hoarde",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -514,6 +587,7 @@
     {
       "name": "5th Candle",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -521,6 +595,7 @@
     {
       "name": "Eggsecution",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -528,6 +603,7 @@
     {
       "name": "Mystic Undead",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -535,6 +611,7 @@
     {
       "name": "Sapling Bud",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -542,6 +619,7 @@
     {
       "name": "Ghosty",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -549,6 +627,7 @@
     {
       "name": "Polar Pal",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -556,6 +635,7 @@
     {
       "name": "Undead Ghoul",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -563,6 +643,7 @@
     {
       "name": "Ghostly Knight",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -570,6 +651,7 @@
     {
       "name": "Peppermint Pal",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -577,6 +659,7 @@
     {
       "name": "Bunny Plush",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -584,6 +667,7 @@
     {
       "name": "Vaporsaur",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -591,6 +675,7 @@
     {
       "name": "Jetfox",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -598,6 +683,7 @@
     {
       "name": "Cog Dog",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -605,6 +691,7 @@
     {
       "name": "Coco Mimic",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -612,6 +699,7 @@
     {
       "name": "Jester",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -619,6 +707,7 @@
     {
       "name": "Songbird",
       "value": 4,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 3 PETS"
@@ -626,6 +715,7 @@
     {
       "name": "The Best Gift",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -633,6 +723,7 @@
     {
       "name": "Buncup",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -640,6 +731,7 @@
     {
       "name": "Greg",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -647,6 +739,7 @@
     {
       "name": "Globe",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -654,6 +747,7 @@
     {
       "name": "Portal Demon",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -661,6 +755,7 @@
     {
       "name": "Pumpkin Head",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -668,6 +763,7 @@
     {
       "name": "Snow Dude",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -675,6 +771,7 @@
     {
       "name": "Snow Globe",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -682,6 +779,7 @@
     {
       "name": "Stocking Cat",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -689,6 +787,7 @@
     {
       "name": "Xmas Teddy",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -696,6 +795,7 @@
     {
       "name": "Wizard Frog",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -703,6 +803,7 @@
     {
       "name": "Lucky Neko",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -710,6 +811,7 @@
     {
       "name": "Tiger Cub",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -717,6 +819,7 @@
     {
       "name": "Love Letter",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -724,6 +827,7 @@
     {
       "name": "Chonk Bunny",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -731,6 +835,7 @@
     {
       "name": "MallowBun",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -738,6 +843,7 @@
     {
       "name": "Chocolate Bar",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -745,6 +851,7 @@
     {
       "name": "Moth",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -752,6 +859,7 @@
     {
       "name": "Security Drone",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -759,6 +867,7 @@
     {
       "name": "Mr. Hat",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -766,6 +875,7 @@
     {
       "name": "Lantern",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 PETS"
@@ -773,6 +883,7 @@
     {
       "name": "Chick Hatchling",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -780,6 +891,7 @@
     {
       "name": "Soul Spirits",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -787,6 +899,7 @@
     {
       "name": "Pumpkin Friend",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -794,6 +907,7 @@
     {
       "name": "Gingerbread Pal",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -801,6 +915,7 @@
     {
       "name": "Festive Penguin",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -808,6 +923,7 @@
     {
       "name": "Choctopus",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -815,6 +931,7 @@
     {
       "name": "Cold Companions",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -822,6 +939,7 @@
     {
       "name": "Chester",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -829,6 +947,7 @@
     {
       "name": "Skelly",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -836,6 +955,7 @@
     {
       "name": "Astrolotl",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -843,6 +963,7 @@
     {
       "name": "Pail Pal",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -850,6 +971,7 @@
     {
       "name": "Plague Drone",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 1,
       "tier": "TIER 3 PETS"
@@ -857,6 +979,7 @@
     {
       "name": "Pirate Ship",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -864,6 +987,7 @@
     {
       "name": "RIP",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -871,6 +995,7 @@
     {
       "name": "Robo Pal",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -878,6 +1003,7 @@
     {
       "name": "Swirly",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -885,6 +1011,7 @@
     {
       "name": "Mushy",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 PETS"
@@ -892,6 +1019,7 @@
     {
       "name": "Lava Seal",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 PETS"
@@ -899,6 +1027,7 @@
     {
       "name": "Pumpkin Plush",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -906,6 +1035,7 @@
     {
       "name": "Snow Pal",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -913,6 +1043,7 @@
     {
       "name": "Toy Train",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -927,6 +1058,7 @@
     {
       "name": "Sleigh",
       "value": 3,
+      "valtype": "Rares",
       "demand": 4,
       "rarity": 3,
       "tier": "TIER 3 PETS"
@@ -934,6 +1066,7 @@
     {
       "name": "Mr. Bell",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -941,6 +1074,7 @@
     {
       "name": "G00D B0Y",
       "value": 1,
+      "valtype": "Rares",
       "demand": 4,
       "rarity": 1,
       "tier": "TIER 3 PETS"
@@ -948,6 +1082,7 @@
     {
       "name": "Turtle",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 PETS"
@@ -955,6 +1090,7 @@
     {
       "name": "Cat",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 PETS"
@@ -962,6 +1098,7 @@
     {
       "name": "Ufo",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 PETS"
@@ -969,6 +1106,7 @@
     {
       "name": "Penguin",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 PETS"
@@ -976,6 +1114,7 @@
     {
       "name": "Wreathe",
       "value": 2,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 4,
       "tier": "TIER 3 PETS"
@@ -992,6 +1131,7 @@
     {
       "name": "Coal",
       "value": 70,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 3 COMMONS"
@@ -999,6 +1139,7 @@
     {
       "name": "Sinister",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1006,6 +1147,7 @@
     {
       "name": "Slime Eye",
       "value": 10,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 3 COMMONS"
@@ -1013,6 +1155,7 @@
     {
       "name": "Kool-Aid",
       "value": 10,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1020,6 +1163,7 @@
     {
       "name": "Spiderwebs",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 3 COMMONS"
@@ -1027,6 +1171,7 @@
     {
       "name": "Egg",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1034,6 +1179,7 @@
     {
       "name": "Clover",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1041,6 +1187,7 @@
     {
       "name": "1000 Degree",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1048,6 +1195,7 @@
     {
       "name": "Candy Cane",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1055,6 +1203,7 @@
     {
       "name": "Nature",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1062,6 +1211,7 @@
     {
       "name": "Grass",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1069,6 +1219,7 @@
     {
       "name": "Artisan",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1076,6 +1227,7 @@
     {
       "name": "Aqua Green",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1083,6 +1235,7 @@
     {
       "name": "Candy Corn",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1090,6 +1243,7 @@
     {
       "name": "Meat",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1097,6 +1251,7 @@
     {
       "name": "Mummy",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1104,6 +1259,7 @@
     {
       "name": "Apple Cane",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1111,6 +1267,7 @@
     {
       "name": "Icicle",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1118,6 +1275,7 @@
     {
       "name": "Slush",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1125,6 +1283,7 @@
     {
       "name": "Sweet Fragment",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1132,6 +1291,7 @@
     {
       "name": "Pizza",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1139,6 +1299,7 @@
     {
       "name": "Tofuu",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1146,6 +1307,7 @@
     {
       "name": "Seedeng",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1153,6 +1315,7 @@
     {
       "name": "Robo",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1160,6 +1323,7 @@
     {
       "name": "Poke",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1167,6 +1331,7 @@
     {
       "name": "Lemon",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1174,6 +1339,7 @@
     {
       "name": "Sour Spring",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1181,6 +1347,7 @@
     {
       "name": "Pastel Pink",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1188,6 +1355,7 @@
     {
       "name": "Pastel Green",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1195,6 +1363,7 @@
     {
       "name": "Pastel Red",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1202,6 +1371,7 @@
     {
       "name": "Frogs",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1209,6 +1379,7 @@
     {
       "name": "Crow",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1216,6 +1387,7 @@
     {
       "name": "Ribbons",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1223,6 +1395,7 @@
     {
       "name": "Raspberry Rush",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1230,6 +1403,7 @@
     {
       "name": "Jawbreaker",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1237,6 +1411,7 @@
     {
       "name": "Snowy Friend",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1244,6 +1419,7 @@
     {
       "name": "Diva",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1251,6 +1427,7 @@
     {
       "name": "Metallic Snow",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1258,6 +1435,7 @@
     {
       "name": "Jolly Trees",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1265,6 +1443,7 @@
     {
       "name": "Tentacle",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1272,6 +1451,7 @@
     {
       "name": "Pup",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1279,6 +1459,7 @@
     {
       "name": "Melon Seeds",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1286,6 +1467,7 @@
     {
       "name": "Moon",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1293,6 +1475,7 @@
     {
       "name": "Eerie",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1300,6 +1483,7 @@
     {
       "name": "Bats",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1307,6 +1491,7 @@
     {
       "name": "Witch",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1314,6 +1499,7 @@
     {
       "name": "Treat",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1321,6 +1507,7 @@
     {
       "name": "Soft Flakes",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1328,6 +1515,7 @@
     {
       "name": "Wrapped",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1335,6 +1523,7 @@
     {
       "name": "Naughty List",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1342,6 +1531,7 @@
     {
       "name": "Pink Cane",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1349,6 +1539,7 @@
     {
       "name": "Jolly Bells",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 3 COMMONS"
@@ -1356,6 +1547,7 @@
     {
       "name": "Cool Clover",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 3 COMMONS"
@@ -1363,6 +1555,7 @@
     {
       "name": "Juice",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1370,6 +1563,7 @@
     {
       "name": "Robin Eggs",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1377,6 +1571,7 @@
     {
       "name": "Summer Lights",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1384,6 +1579,7 @@
     {
       "name": "Bowling",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1391,6 +1587,7 @@
     {
       "name": "Gum Bubbles",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1398,6 +1595,7 @@
     {
       "name": "Red Nosed",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 7,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1405,6 +1603,7 @@
     {
       "name": "Mistletoe",
       "value": 1,
+      "valtype": "Rares",
       "demand": 5,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1412,6 +1611,7 @@
     {
       "name": "Gingerbread Face",
       "value": 1,
+      "valtype": "Rares",
       "demand": 5,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1419,6 +1619,7 @@
     {
       "name": "Present",
       "value": 1,
+      "valtype": "Rares",
       "demand": 5,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1426,6 +1627,7 @@
     {
       "name": "Chimney",
       "value": 1,
+      "valtype": "Rares",
       "demand": 5,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1433,6 +1635,7 @@
     {
       "name": "Snowball",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1440,6 +1643,7 @@
     {
       "name": "Snowfall",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1447,6 +1651,7 @@
     {
       "name": "Elf Cheer",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1454,6 +1659,7 @@
     {
       "name": "Santa Delivery",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1461,6 +1667,7 @@
     {
       "name": "Gingerbros",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1468,6 +1675,7 @@
     {
       "name": "Pink Tech",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1475,6 +1683,7 @@
     {
       "name": "Shade Watcher",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1482,6 +1691,7 @@
     {
       "name": "Carved Pumpkins",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1489,6 +1699,7 @@
     {
       "name": "Gnomies",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1496,6 +1707,7 @@
     {
       "name": "Monster Mouth",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1503,6 +1715,7 @@
     {
       "name": "Midnight Moon",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1510,6 +1723,7 @@
     {
       "name": "Winter Fog",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1517,6 +1731,7 @@
     {
       "name": "Mystery Gift",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1524,6 +1739,7 @@
     {
       "name": "Tangled",
       "value": 3,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1531,6 +1747,7 @@
     {
       "name": "Candle",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1538,6 +1755,7 @@
     {
       "name": "Chocolate Chip",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1545,6 +1763,7 @@
     {
       "name": "AYE NO CAP",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1552,6 +1771,7 @@
     {
       "name": "Branches",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1559,6 +1779,7 @@
     {
       "name": "Candy Bar",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1566,6 +1787,7 @@
     {
       "name": "Boo",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1573,6 +1795,7 @@
     {
       "name": "Gourd",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1580,6 +1803,7 @@
     {
       "name": "Pirate",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1587,6 +1811,7 @@
     {
       "name": "Creamsicle",
       "value": 2,
+      "valtype": "Commons",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 3 COMMONS"
@@ -1594,6 +1819,7 @@
     {
       "name": "Red",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1601,6 +1827,7 @@
     {
       "name": "Blue",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1608,6 +1835,7 @@
     {
       "name": "Yellow",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1615,6 +1843,7 @@
     {
       "name": "Purple",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1622,6 +1851,7 @@
     {
       "name": "Green",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1629,6 +1859,7 @@
     {
       "name": "Orange",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1636,6 +1867,7 @@
     {
       "name": "Pink",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1643,6 +1875,7 @@
     {
       "name": "Medic",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1650,6 +1883,7 @@
     {
       "name": "Sunrise",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1657,6 +1891,7 @@
     {
       "name": "Trunk",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1664,6 +1899,7 @@
     {
       "name": "Cow",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1671,6 +1907,7 @@
     {
       "name": "Diamond Plate",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1678,6 +1915,7 @@
     {
       "name": "Pebble",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1685,6 +1923,7 @@
     {
       "name": "Zebra",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1692,6 +1931,7 @@
     {
       "name": "Burn",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1699,6 +1939,7 @@
     {
       "name": "Pearl",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1706,6 +1947,7 @@
     {
       "name": "Metallic Fade",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1713,6 +1955,7 @@
     {
       "name": "Green Rush",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1720,6 +1963,7 @@
     {
       "name": "Deep Orange",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1727,6 +1971,7 @@
     {
       "name": "Prism",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1734,6 +1979,7 @@
     {
       "name": "Roughed",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1741,6 +1987,7 @@
     {
       "name": "Hardened",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1748,6 +1995,7 @@
     {
       "name": "Ice",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1755,6 +2003,7 @@
     {
       "name": "Marble",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1762,6 +2011,7 @@
     {
       "name": "Wanwood",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1769,6 +2019,7 @@
     {
       "name": "Damascus",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1776,6 +2027,7 @@
     {
       "name": "Binary",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1783,6 +2035,7 @@
     {
       "name": "Edged",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1790,6 +2043,7 @@
     {
       "name": "Poison",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1797,6 +2051,7 @@
     {
       "name": "Shark",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1804,6 +2059,7 @@
     {
       "name": "Viper",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1811,6 +2067,7 @@
     {
       "name": "Sand",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1818,6 +2075,7 @@
     {
       "name": "Water",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1825,6 +2083,7 @@
     {
       "name": "Sparkle Time",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1832,6 +2091,7 @@
     {
       "name": "Polar",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1839,6 +2099,7 @@
     {
       "name": "Diy",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1846,6 +2107,7 @@
     {
       "name": "Kitty",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1853,6 +2115,7 @@
     {
       "name": "Ghoul",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1860,6 +2123,7 @@
     {
       "name": "Midnight",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1867,6 +2131,7 @@
     {
       "name": "Pitch Black",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1874,6 +2139,7 @@
     {
       "name": "Tally",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1881,6 +2147,7 @@
     {
       "name": "Energy Fade",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1888,6 +2155,7 @@
     {
       "name": "Caustic",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1895,6 +2163,7 @@
     {
       "name": "Slime",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1902,6 +2171,7 @@
     {
       "name": "Garnet",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1909,6 +2179,7 @@
     {
       "name": "Bananas",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1916,6 +2187,7 @@
     {
       "name": "Gold Foil",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1923,6 +2195,7 @@
     {
       "name": "Cloudy",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1930,6 +2203,7 @@
     {
       "name": "Sheep",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1937,6 +2211,7 @@
     {
       "name": "Bear",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -1944,6 +2219,7 @@
     {
       "name": "AI",
       "value": 1,
+      "valtype": "Commons",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 3 COMMONS"
@@ -2781,6 +3057,7 @@
     {
       "name": "Static",
       "value": 110,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 RARES"
@@ -2788,6 +3065,7 @@
     {
       "name": "Flakes",
       "value": 65,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 RARES"
@@ -2795,6 +3073,7 @@
     {
       "name": "Ornate",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 RARES"
@@ -2802,6 +3081,7 @@
     {
       "name": "Spectrum",
       "value": 40,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 RARES"
@@ -2809,6 +3089,7 @@
     {
       "name": "Space Buds",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 8,
       "tier": "TIER 4 RARES"
@@ -2816,6 +3097,7 @@
     {
       "name": "Black Chroma",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 RARES"
@@ -2823,6 +3105,7 @@
     {
       "name": "Reaper",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 RARES"
@@ -2830,6 +3113,7 @@
     {
       "name": "Shiny Luck",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 RARES"
@@ -2837,6 +3121,7 @@
     {
       "name": "Red Sparkle Time",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2844,6 +3129,7 @@
     {
       "name": "Sparkle",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2851,6 +3137,7 @@
     {
       "name": "Storm Clouds",
       "value": 10,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 4 RARES"
@@ -2858,6 +3145,7 @@
     {
       "name": "Golden Hoof",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 RARES"
@@ -2865,6 +3153,7 @@
     {
       "name": "Golem",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2872,6 +3161,7 @@
     {
       "name": "L0AD1NG",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2879,6 +3169,7 @@
     {
       "name": "Fluffle",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 4 RARES"
@@ -2886,6 +3177,7 @@
     {
       "name": "Radioactive",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2893,6 +3185,7 @@
     {
       "name": "Sun Stain",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2900,6 +3193,7 @@
     {
       "name": "Decadent Red",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2907,6 +3201,7 @@
     {
       "name": "Frosting",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2914,6 +3209,7 @@
     {
       "name": "Honeycomb",
       "value": 3,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2921,6 +3217,7 @@
     {
       "name": "Jolly Blue",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2928,6 +3225,7 @@
     {
       "name": "Jolly Green",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2935,6 +3233,7 @@
     {
       "name": "Jolly Red",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2942,6 +3241,7 @@
     {
       "name": "Blessed",
       "value": 5,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 RARES"
@@ -2949,6 +3249,7 @@
     {
       "name": "Super Sugar",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2956,6 +3257,7 @@
     {
       "name": "Eyes",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2963,6 +3265,7 @@
     {
       "name": "Haunted",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -2970,6 +3273,7 @@
     {
       "name": "Iron Regal",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -2977,6 +3281,7 @@
     {
       "name": "Noxious",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -2984,6 +3289,7 @@
     {
       "name": "Spirit",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -2991,6 +3297,7 @@
     {
       "name": "Cake Pop",
       "value": 2,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -2998,6 +3305,7 @@
     {
       "name": "Cactus",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -3005,6 +3313,7 @@
     {
       "name": "Crystalline",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3012,6 +3321,7 @@
     {
       "name": "Green Glow",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3019,6 +3329,7 @@
     {
       "name": "Holiday Fade",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3026,6 +3337,7 @@
     {
       "name": "Fancy Metalic",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3033,6 +3345,7 @@
     {
       "name": "Cool Spring",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3040,6 +3353,7 @@
     {
       "name": "Deep Pastel",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3047,6 +3361,7 @@
     {
       "name": "Sour Cane",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3054,6 +3369,7 @@
     {
       "name": "Awakened",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3061,6 +3377,7 @@
     {
       "name": "Fruit Fiesta",
       "value": 1,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3075,6 +3392,7 @@
     {
       "name": "Dark Eve",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3082,6 +3400,7 @@
     {
       "name": "Frozen Solid",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3089,6 +3408,7 @@
     {
       "name": "Blue Light",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3096,6 +3416,7 @@
     {
       "name": "Good Glow",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3103,6 +3424,7 @@
     {
       "name": "Popsicle",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3110,6 +3432,7 @@
     {
       "name": "Golazo",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3117,6 +3440,7 @@
     {
       "name": "Chocolate",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3124,6 +3448,7 @@
     {
       "name": "Butterflies",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3131,6 +3456,7 @@
     {
       "name": "Dracula",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3138,6 +3464,7 @@
     {
       "name": "Brainz",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3145,6 +3472,7 @@
     {
       "name": "Black Cat",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3152,6 +3480,7 @@
     {
       "name": "Werewolf",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3159,6 +3488,7 @@
     {
       "name": "Lime",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3166,6 +3496,7 @@
     {
       "name": "Sour Sugar",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3173,6 +3504,7 @@
     {
       "name": "Chilling Ice",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3180,6 +3512,7 @@
     {
       "name": "Little Helpers",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3187,6 +3520,7 @@
     {
       "name": "Treats",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3194,6 +3528,7 @@
     {
       "name": "Starry",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3201,6 +3536,7 @@
     {
       "name": "Toys",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3208,6 +3544,7 @@
     {
       "name": "Good",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3215,6 +3552,7 @@
     {
       "name": "Emergence",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3222,6 +3560,7 @@
     {
       "name": "Planetary",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3229,6 +3568,7 @@
     {
       "name": "Tropical Scribble",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3236,6 +3576,7 @@
     {
       "name": "Lantern Bugs",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3243,6 +3584,7 @@
     {
       "name": "Green Zebra",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3250,6 +3592,7 @@
     {
       "name": "Arcade",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3257,6 +3600,7 @@
     {
       "name": "Eggtastic",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3264,6 +3608,7 @@
     {
       "name": "Flutter",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3271,6 +3616,7 @@
     {
       "name": "Carrot",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3278,6 +3624,7 @@
     {
       "name": "Opal Dye",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3285,6 +3632,7 @@
     {
       "name": "Spring Showers",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3292,6 +3640,7 @@
     {
       "name": "Peeps",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3299,6 +3648,7 @@
     {
       "name": "Santa Deco",
       "value": 3,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3306,6 +3656,7 @@
     {
       "name": "Nutcracker",
       "value": 1,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -3313,6 +3664,7 @@
     {
       "name": "Sugar Plum",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 5,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3327,6 +3679,7 @@
     {
       "name": "Hot Chocolate",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 5,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3334,6 +3687,7 @@
     {
       "name": "Shattered Bauble",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 5,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3341,6 +3695,7 @@
     {
       "name": "Frozen Flake",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3348,6 +3703,7 @@
     {
       "name": "Vibrant Wrapping",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3355,6 +3711,7 @@
     {
       "name": "Tree Wrapping",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3362,6 +3719,7 @@
     {
       "name": "Jolly Wrapping",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3369,6 +3727,7 @@
     {
       "name": "Hacker",
       "value": 2,
+      "valtype": "Rares",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3376,6 +3735,7 @@
     {
       "name": "Growth",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3383,6 +3743,7 @@
     {
       "name": "Spooky Lantern",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3390,6 +3751,7 @@
     {
       "name": "Vampiric",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3397,6 +3759,7 @@
     {
       "name": "Skelly Heart",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3404,6 +3767,7 @@
     {
       "name": "Yeti",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3411,6 +3775,7 @@
     {
       "name": "Wreaths",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3418,6 +3783,7 @@
     {
       "name": "Toy Bricks",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3425,6 +3791,7 @@
     {
       "name": "Nougat",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3432,6 +3799,7 @@
     {
       "name": "Jingle Bells",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3439,6 +3807,7 @@
     {
       "name": "Tendrils",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3446,6 +3815,7 @@
     {
       "name": "Bone",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3453,6 +3823,7 @@
     {
       "name": "Door",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3460,6 +3831,7 @@
     {
       "name": "Hypnosis",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3467,6 +3839,7 @@
     {
       "name": "Gravestone",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3474,6 +3847,7 @@
     {
       "name": "Sandcastle",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3481,6 +3855,7 @@
     {
       "name": "Pixel Bee",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3488,6 +3863,7 @@
     {
       "name": "Spring Swirls",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3495,6 +3871,7 @@
     {
       "name": "Pastel Fade",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3502,6 +3879,7 @@
     {
       "name": "Green Plaid",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3509,6 +3887,7 @@
     {
       "name": "Pink Plaid",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3516,6 +3895,7 @@
     {
       "name": "Orange Plaid",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3523,6 +3903,7 @@
     {
       "name": "Eggy Bunch",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3530,6 +3911,7 @@
     {
       "name": "Jade Tiger",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3537,6 +3919,7 @@
     {
       "name": "Bonbon",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3544,6 +3927,7 @@
     {
       "name": "Candy Hearts",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3551,6 +3935,7 @@
     {
       "name": "Sugarburst",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3558,6 +3943,7 @@
     {
       "name": "Lovely Gift",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3565,6 +3951,7 @@
     {
       "name": "Luxury",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3572,6 +3959,7 @@
     {
       "name": "Gem Acolyte",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3579,6 +3967,7 @@
     {
       "name": "Frost Aura",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3586,6 +3975,7 @@
     {
       "name": "Cookie Treats",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3593,6 +3983,7 @@
     {
       "name": "Hot Cocoa",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3600,6 +3991,7 @@
     {
       "name": "Green Sweater",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3607,6 +3999,7 @@
     {
       "name": "Purple Sweater",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3614,6 +4007,7 @@
     {
       "name": "Red Sweater",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3621,6 +4015,7 @@
     {
       "name": "Pixel Zombie",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3628,6 +4023,7 @@
     {
       "name": "Pumpkin Ornate",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3635,6 +4031,7 @@
     {
       "name": "Specter",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3642,6 +4039,7 @@
     {
       "name": "Spooky Neon",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3649,6 +4047,7 @@
     {
       "name": "Chill",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3656,6 +4055,7 @@
     {
       "name": "Illusion",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3663,6 +4063,7 @@
     {
       "name": "Checkers",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3670,6 +4071,7 @@
     {
       "name": "Focus",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3677,6 +4079,7 @@
     {
       "name": "Emerald Glow",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3684,6 +4087,7 @@
     {
       "name": "Aquarius",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3691,6 +4095,7 @@
     {
       "name": "Scratch",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3698,6 +4103,7 @@
     {
       "name": "Sourpatch",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3705,6 +4111,7 @@
     {
       "name": "Pop",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3712,6 +4119,7 @@
     {
       "name": "Bubblegum",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3719,6 +4127,7 @@
     {
       "name": "Reptile",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3726,6 +4135,7 @@
     {
       "name": "Tiger",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3733,6 +4143,7 @@
     {
       "name": "Colors",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3740,6 +4151,7 @@
     {
       "name": "Money",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3747,6 +4159,7 @@
     {
       "name": "Frost",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 5,
       "tier": "TIER 4 RARES"
@@ -3754,6 +4167,7 @@
     {
       "name": "Hippie",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3761,6 +4175,7 @@
     {
       "name": "Waves",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3768,6 +4183,7 @@
     {
       "name": "Ocean",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3775,6 +4191,7 @@
     {
       "name": "Wisps",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3782,6 +4199,7 @@
     {
       "name": "Swirls",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3789,6 +4207,7 @@
     {
       "name": "Aura",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3796,6 +4215,7 @@
     {
       "name": "Metal Tint",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3803,6 +4223,7 @@
     {
       "name": "Iridescent",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3810,6 +4231,7 @@
     {
       "name": "Ultra Digital",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3817,6 +4239,7 @@
     {
       "name": "Corrosion",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3824,6 +4247,7 @@
     {
       "name": "Neon",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3831,6 +4255,7 @@
     {
       "name": "Indy",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3838,6 +4263,7 @@
     {
       "name": "Solar",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3845,6 +4271,7 @@
     {
       "name": "Joker",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3852,6 +4279,7 @@
     {
       "name": "Grey Fade",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3859,6 +4287,7 @@
     {
       "name": "Hazard",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3866,6 +4295,7 @@
     {
       "name": "Amethyst",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3873,6 +4303,7 @@
     {
       "name": "Adurite",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3880,6 +4311,7 @@
     {
       "name": "Dark Matter",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3887,6 +4319,7 @@
     {
       "name": "Fruit Punch",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3894,6 +4327,7 @@
     {
       "name": "Ultra Blue",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3901,6 +4335,7 @@
     {
       "name": "Rainbow Static",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3908,6 +4343,7 @@
     {
       "name": "Cosmic Rust",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3915,6 +4351,7 @@
     {
       "name": "Bluesteel",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3922,6 +4359,7 @@
     {
       "name": "Blaze",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3929,6 +4367,7 @@
     {
       "name": "Draconic",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3936,6 +4375,7 @@
     {
       "name": "Neon Koi",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3943,6 +4383,7 @@
     {
       "name": "Blastoff",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3950,6 +4391,7 @@
     {
       "name": "Breakfast",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3957,6 +4399,7 @@
     {
       "name": "Clown",
       "value": 1,
+      "valtype": "Rares",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3964,6 +4407,7 @@
     {
       "name": "Key",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 RARES"
@@ -3971,6 +4415,7 @@
     {
       "name": "Skull Grafitti",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3978,6 +4423,7 @@
     {
       "name": "Ice Skates",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 5,
       "rarity": 4,
       "tier": "TIER 4 RARES"
@@ -3985,6 +4431,7 @@
     {
       "name": "Ice Shards",
       "value": 2,
+      "valtype": "Rares",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 RARES"
@@ -3994,6 +4441,7 @@
     {
       "name": "Elegant Blade",
       "value": 475,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4001,6 +4449,7 @@
     {
       "name": "Gilded Hatchet",
       "value": 170,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 9,
       "tier": "TIER 4 EXOTICS"
@@ -4008,6 +4457,7 @@
     {
       "name": "Skeleton King",
       "value": 170,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 7,
       "tier": "TIER 4 EXOTICS"
@@ -4015,6 +4465,7 @@
     {
       "name": "Autumn Saber",
       "value": 110,
+      "valtype": "Value",
       "demand": 8,
       "rarity": 7,
       "tier": "TIER 4 EXOTICS"
@@ -4022,6 +4473,7 @@
     {
       "name": "Krampus",
       "value": 100,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4029,6 +4481,7 @@
     {
       "name": "Spring Saber",
       "value": 85,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4036,6 +4489,7 @@
     {
       "name": "Holiday Saber",
       "value": 85,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4043,6 +4497,7 @@
     {
       "name": "Anguish",
       "value": 70,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4050,6 +4505,7 @@
     {
       "name": "Superfreeze",
       "value": 75,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4057,6 +4513,7 @@
     {
       "name": "Nightmare",
       "value": 65,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4064,6 +4521,7 @@
     {
       "name": "Gilded Luck",
       "value": 65,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4071,6 +4529,7 @@
     {
       "name": "Corrupted Axe",
       "value": 65,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4078,6 +4537,7 @@
     {
       "name": "Bat Scythe",
       "value": 55,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4085,6 +4545,7 @@
     {
       "name": "Flame Mace",
       "value": 55,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4092,6 +4553,7 @@
     {
       "name": "Lord Sinister",
       "value": 55,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4099,6 +4561,7 @@
     {
       "name": "Lucky Blade",
       "value": 50,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4106,6 +4569,7 @@
     {
       "name": "Soul",
       "value": 40,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4113,6 +4577,7 @@
     {
       "name": "Holiday Blade",
       "value": 40,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4120,6 +4585,7 @@
     {
       "name": "Candy Slayer",
       "value": 35,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4127,6 +4593,7 @@
     {
       "name": "Bone Scythe",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4134,6 +4601,7 @@
     {
       "name": "Steel Stinger",
       "value": 35,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 EXOTICS"
@@ -4141,6 +4609,7 @@
     {
       "name": "Dragon Breath",
       "value": 35,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4148,6 +4617,7 @@
     {
       "name": "Mystic Slugger",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4155,6 +4625,7 @@
     {
       "name": "Ultraviolet",
       "value": 25,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4162,6 +4633,7 @@
     {
       "name": "Electron",
       "value": 25,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4169,6 +4641,7 @@
     {
       "name": "Possessed Axe",
       "value": 25,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4176,6 +4649,7 @@
     {
       "name": "Snowman Nose",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4183,6 +4657,7 @@
     {
       "name": "Linked",
       "value": 20,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4190,6 +4665,7 @@
     {
       "name": "Frost King",
       "value": 15,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4197,6 +4673,7 @@
     {
       "name": "Earthen Staff",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4204,6 +4681,7 @@
     {
       "name": "Egg Claymore",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4211,6 +4689,7 @@
     {
       "name": "Electro Saw",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4218,6 +4697,7 @@
     {
       "name": "Burger Blade",
       "value": 20,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4225,6 +4705,7 @@
     {
       "name": "Sinister Saber",
       "value": 20,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4232,6 +4713,7 @@
     {
       "name": "Butcher Cookie",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4239,6 +4721,7 @@
     {
       "name": "Dark Crystal",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4246,6 +4729,7 @@
     {
       "name": "Faun",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4253,6 +4737,7 @@
     {
       "name": "Fairy Axe",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4260,6 +4745,7 @@
     {
       "name": "Crusher",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4267,6 +4753,7 @@
     {
       "name": "Jolly Blade",
       "value": 7,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4274,6 +4761,7 @@
     {
       "name": "Heart Pop",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4281,6 +4769,7 @@
     {
       "name": "Vampire",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4288,6 +4777,7 @@
     {
       "name": "Lion Dance",
       "value": 6,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4295,6 +4785,7 @@
     {
       "name": "Firebrand",
       "value": 7,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4302,6 +4793,7 @@
     {
       "name": "Solar Saber",
       "value": 6,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4309,6 +4801,7 @@
     {
       "name": "Imp Trident",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4316,6 +4809,7 @@
     {
       "name": "Gifted Blade",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4323,6 +4817,7 @@
     {
       "name": "Naughty Blade",
       "value": 5,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4330,6 +4825,7 @@
     {
       "name": "Peppermint Royal",
       "value": 5,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4337,6 +4833,7 @@
     {
       "name": "Snowman Cone",
       "value": 5,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4344,6 +4841,7 @@
     {
       "name": "Sunbringer",
       "value": 5,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4351,6 +4849,7 @@
     {
       "name": "Batwing",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4358,6 +4857,7 @@
     {
       "name": "Chainsaw",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4365,6 +4865,7 @@
     {
       "name": "Impaler",
       "value": 5,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4372,6 +4873,7 @@
     {
       "name": "Holly Splitter",
       "value": 4,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4379,6 +4881,7 @@
     {
       "name": "Larry",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4386,6 +4889,7 @@
     {
       "name": "Arcticalibur",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4393,6 +4897,7 @@
     {
       "name": "Cane Dagger",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4400,6 +4905,7 @@
     {
       "name": "Polar Kunai",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4407,6 +4913,7 @@
     {
       "name": "Pumpkin Dagger",
       "value": 4,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4414,6 +4921,7 @@
     {
       "name": "Old Shovel",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4421,6 +4929,7 @@
     {
       "name": "Cosmo Katana",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4428,6 +4937,7 @@
     {
       "name": "Pine Dagger",
       "value": 3,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4435,6 +4945,7 @@
     {
       "name": "Aqua Wisp",
       "value": 3,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4442,6 +4953,7 @@
     {
       "name": "Blue Pop",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4449,6 +4961,7 @@
     {
       "name": "Cute Dagger",
       "value": 3,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4456,6 +4969,7 @@
     {
       "name": "Fungus",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4463,6 +4977,7 @@
     {
       "name": "Infernal Cleaver",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4470,6 +4985,7 @@
     {
       "name": "Red Pop",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4477,6 +4993,7 @@
     {
       "name": "Shark Hook",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4484,6 +5001,7 @@
     {
       "name": "Sweethorn",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4491,6 +5009,7 @@
     {
       "name": "Undead Arm",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4498,6 +5017,7 @@
     {
       "name": "White Pop",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4505,6 +5025,7 @@
     {
       "name": "Water Spear",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4512,6 +5033,7 @@
     {
       "name": "Starlight",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -4519,6 +5041,7 @@
     {
       "name": "Kunai",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -4526,6 +5049,7 @@
     {
       "name": "Steampunk",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -4533,6 +5057,7 @@
     {
       "name": "Faberge Trident",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4540,6 +5065,7 @@
     {
       "name": "Blossom Tessen",
       "value": 3,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4547,6 +5073,7 @@
     {
       "name": "Butterfly Knife",
       "value": 3,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -4554,6 +5081,7 @@
     {
       "name": "Gem Berserker",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4561,6 +5089,7 @@
     {
       "name": "Peppermint Poke",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4568,6 +5097,7 @@
     {
       "name": "Grave Digger",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4575,6 +5105,7 @@
     {
       "name": "Lunar Polearm",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4582,6 +5113,7 @@
     {
       "name": "Parasite",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4589,6 +5121,7 @@
     {
       "name": "Birthday Blade",
       "value": 3,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4596,6 +5129,7 @@
     {
       "name": "Lucky Dagger",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4603,6 +5137,7 @@
     {
       "name": "Coal Cleaver",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4610,6 +5145,7 @@
     {
       "name": "Leech",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4617,6 +5153,7 @@
     {
       "name": "Scifae",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4624,6 +5161,7 @@
     {
       "name": "Snow Scepter",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4631,6 +5169,7 @@
     {
       "name": "Snow Slasher",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4638,6 +5177,7 @@
     {
       "name": "Zombie Killer",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 3,
       "tier": "TIER 4 EXOTICS"
@@ -4645,6 +5185,7 @@
     {
       "name": "Arachnid Axe",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4652,6 +5193,7 @@
     {
       "name": "Blocky Blade",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4659,6 +5201,7 @@
     {
       "name": "Candy Kunai",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4666,6 +5209,7 @@
     {
       "name": "Cookie Cutter",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4673,6 +5217,7 @@
     {
       "name": "Cupid Sword",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4680,6 +5225,7 @@
     {
       "name": "Festive Pine",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4687,6 +5233,7 @@
     {
       "name": "Frigid Blade",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4694,6 +5241,7 @@
     {
       "name": "Fruit Kebab",
       "value": 3,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4701,6 +5249,7 @@
     {
       "name": "Holly Blade",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4708,6 +5257,7 @@
     {
       "name": "Jolly Bell",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4715,6 +5265,7 @@
     {
       "name": "Scorpion Stinger",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4722,6 +5273,7 @@
     {
       "name": "Seafoam",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4729,6 +5281,7 @@
     {
       "name": "Skull Spear",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4736,6 +5289,7 @@
     {
       "name": "Snow Crystal",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4743,6 +5297,7 @@
     {
       "name": "Spider Sickle",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4750,6 +5305,7 @@
     {
       "name": "Winter Tessen",
       "value": 2,
+      "valtype": "Value",
       "demand": 2,
       "rarity": 2,
       "tier": "TIER 4 EXOTICS"
@@ -4757,6 +5313,7 @@
     {
       "name": "Thorn",
       "value": 50,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4764,6 +5321,7 @@
     {
       "name": "Wicked Polearm",
       "value": 40,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4771,6 +5329,7 @@
     {
       "name": "Rose Calibur",
       "value": 45,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4778,6 +5337,7 @@
     {
       "name": "Haunted Flail",
       "value": 40,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4785,6 +5345,7 @@
     {
       "name": "Rabbit Sai",
       "value": 35,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4792,6 +5353,7 @@
     {
       "name": "Flower Killer",
       "value": 35,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4799,6 +5361,7 @@
     {
       "name": "Bone Axe",
       "value": 35,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4806,6 +5369,7 @@
     {
       "name": "Neptune",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4813,6 +5377,7 @@
     {
       "name": "Dark Arts",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4820,6 +5385,7 @@
     {
       "name": "Cosmic Captain",
       "value": 25,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4827,6 +5393,7 @@
     {
       "name": "Tooth",
       "value": 30,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4834,6 +5401,7 @@
     {
       "name": "Supernova",
       "value": 25,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 EXOTICS"
@@ -4841,6 +5409,7 @@
     {
       "name": "Coal Maul",
       "value": 25,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4848,6 +5417,7 @@
     {
       "name": "Candle Halberd",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4855,6 +5425,7 @@
     {
       "name": "Pot O' Gold",
       "value": 20,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4862,6 +5433,7 @@
     {
       "name": "Sun Slayer",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4869,6 +5441,7 @@
     {
       "name": "Wind Spear",
       "value": 15,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4876,6 +5449,7 @@
     {
       "name": "Machete",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4883,6 +5457,7 @@
     {
       "name": "Prispop",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4890,6 +5465,7 @@
     {
       "name": "Orinthian Axe",
       "value": 15,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4897,6 +5473,7 @@
     {
       "name": "Rainbow God",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4904,6 +5481,7 @@
     {
       "name": "Sapphire",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4911,6 +5489,7 @@
     {
       "name": "Pool Noodle",
       "value": 15,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4918,6 +5497,7 @@
     {
       "name": "Antler",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4925,6 +5505,7 @@
     {
       "name": "Ice Slasher",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4932,6 +5513,7 @@
     {
       "name": "Rolling Pin",
       "value": 15,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4939,6 +5521,7 @@
     {
       "name": "Gilded Greataxe",
       "value": 25,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4946,6 +5529,7 @@
     {
       "name": "Captain's Hook",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -4953,6 +5537,7 @@
     {
       "name": "Scorched Battleaxe",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4960,6 +5545,7 @@
     {
       "name": "Chill Faerie",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4967,6 +5553,7 @@
     {
       "name": "Poison Core",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4974,6 +5561,7 @@
     {
       "name": "Neutron",
       "value": 10,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4981,6 +5569,7 @@
     {
       "name": "Hallow Axe",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4988,6 +5577,7 @@
     {
       "name": "Fire Feather",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -4995,6 +5585,7 @@
     {
       "name": "Gravity Hammer",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -5002,6 +5593,7 @@
     {
       "name": "Molten Core",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -5009,6 +5601,7 @@
     {
       "name": "Violet Karambit",
       "value": 55,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 EXOTICS"
@@ -5016,6 +5609,7 @@
     {
       "name": "Ban Hamar",
       "value": 60,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -5023,6 +5617,7 @@
     {
       "name": "Heartbreaker",
       "value": 55,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5030,6 +5625,7 @@
     {
       "name": "Harvest Blade",
       "value": 60,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 EXOTICS"
@@ -5037,6 +5633,7 @@
     {
       "name": "Ghost Mace",
       "value": 40,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 7,
       "tier": "TIER 4 EXOTICS"
@@ -5044,6 +5641,7 @@
     {
       "name": "Strange Blade",
       "value": 35,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5051,6 +5649,7 @@
     {
       "name": "Void Tooth",
       "value": 45,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 7,
       "tier": "TIER 4 EXOTICS"
@@ -5058,6 +5657,7 @@
     {
       "name": "Thornblade",
       "value": 40,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 7,
       "tier": "TIER 4 EXOTICS"
@@ -5065,6 +5665,7 @@
     {
       "name": "Candy Blade",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -5072,6 +5673,7 @@
     {
       "name": "Cupcake Trident",
       "value": 35,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5079,6 +5681,7 @@
     {
       "name": "Shamrock",
       "value": 30,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 7,
       "tier": "TIER 4 EXOTICS"
@@ -5086,6 +5689,7 @@
     {
       "name": "Leaf Dagger",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5093,6 +5697,7 @@
     {
       "name": "Slayer",
       "value": 25,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5100,6 +5705,7 @@
     {
       "name": "Vaporwave Scythe",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5107,6 +5713,7 @@
     {
       "name": "Reaper Axe",
       "value": 25,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5114,6 +5721,7 @@
     {
       "name": "Royal Egg",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5121,6 +5729,7 @@
     {
       "name": "Rainbow Ninja",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5128,6 +5737,7 @@
     {
       "name": "Cryoslice",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5135,6 +5745,7 @@
     {
       "name": "Cupid",
       "value": 25,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5142,6 +5753,7 @@
     {
       "name": "Pumpkin King",
       "value": 25,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5149,6 +5761,7 @@
     {
       "name": "Bunny Bonk",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5156,6 +5769,7 @@
     {
       "name": "Cookie Karambit",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5163,6 +5777,7 @@
     {
       "name": "Star Axe",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5170,6 +5785,7 @@
     {
       "name": "Dawnstar",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5177,6 +5793,7 @@
     {
       "name": "Coco Cutter",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5184,6 +5801,7 @@
     {
       "name": "Lucky Axe",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5191,6 +5809,7 @@
     {
       "name": "Tailpipe",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5198,6 +5817,7 @@
     {
       "name": "Golden Eagle",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5205,6 +5825,7 @@
     {
       "name": "Desert Jewel",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5212,6 +5833,7 @@
     {
       "name": "Abyssal Spine",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5219,6 +5841,7 @@
     {
       "name": "Abyssal Mace",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5226,6 +5849,7 @@
     {
       "name": "Hex Scythe",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5233,6 +5857,7 @@
     {
       "name": "Choco Bonk",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5240,6 +5865,7 @@
     {
       "name": "Venomshank",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5247,6 +5873,7 @@
     {
       "name": "Sky Lord",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5254,6 +5881,7 @@
     {
       "name": "Gem",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5261,6 +5889,7 @@
     {
       "name": "Undead Lord",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5268,6 +5897,7 @@
     {
       "name": "Time Slicer",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5275,6 +5905,7 @@
     {
       "name": "Spark",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5282,6 +5913,7 @@
     {
       "name": "Elfscalibur",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5289,6 +5921,7 @@
     {
       "name": "Liberator",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5296,6 +5929,7 @@
     {
       "name": "Azure",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -5303,6 +5937,7 @@
     {
       "name": "Clown Bonk",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5310,6 +5945,7 @@
     {
       "name": "Shadowbane",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5317,6 +5953,7 @@
     {
       "name": "Edgy Blade",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5324,6 +5961,7 @@
     {
       "name": "2019 Blade",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5331,6 +5969,7 @@
     {
       "name": "Mystic Falchion",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5338,6 +5977,7 @@
     {
       "name": "Silent Night",
       "value": 8,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5345,6 +5985,7 @@
     {
       "name": "Magma Lord",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5352,6 +5993,7 @@
     {
       "name": "Cutlass",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5359,6 +6001,7 @@
     {
       "name": "Cake Fork",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5366,6 +6009,7 @@
     {
       "name": "Defender",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5373,6 +6017,7 @@
     {
       "name": "Rainbow Legend",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5380,6 +6025,7 @@
     {
       "name": "Bloom",
       "value": 7,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -5387,6 +6033,7 @@
     {
       "name": "Oaken Enforcer",
       "value": 7,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -5394,6 +6041,7 @@
     {
       "name": "Techno",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -5401,6 +6049,7 @@
     {
       "name": "Xmas-inator",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5408,6 +6057,7 @@
     {
       "name": "Floof Katana",
       "value": 7,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5415,6 +6065,7 @@
     {
       "name": "Blizzard",
       "value": 6,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -5422,6 +6073,7 @@
     {
       "name": "Ocean Blade",
       "value": 7,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 EXOTICS"
@@ -5429,6 +6081,7 @@
     {
       "name": "Crypto",
       "value": 6,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -5436,6 +6089,7 @@
     {
       "name": "Eggbeater",
       "value": 6,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 EXOTICS"
@@ -5443,6 +6097,7 @@
     {
       "name": "Jolly Slicer",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 EXOTICS"
@@ -5450,6 +6105,7 @@
     {
       "name": "Techno Mace",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5457,6 +6113,7 @@
     {
       "name": "Ancient Steel",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5464,6 +6121,7 @@
     {
       "name": "Archangel",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5471,6 +6129,7 @@
     {
       "name": "Bandit",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5478,6 +6137,7 @@
     {
       "name": "Blossom Scimitar",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5485,6 +6145,7 @@
     {
       "name": "Chaos Axe",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5492,6 +6153,7 @@
     {
       "name": "Crescendo",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5499,6 +6161,7 @@
     {
       "name": "Dark Blade",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5506,6 +6169,7 @@
     {
       "name": "Dark Claw",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5513,6 +6177,7 @@
     {
       "name": "Doombringer",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5520,6 +6185,7 @@
     {
       "name": "Earthen Blade",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5527,6 +6193,7 @@
     {
       "name": "Emerald Knight",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5534,6 +6201,7 @@
     {
       "name": "Epic Blue",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5541,6 +6209,7 @@
     {
       "name": "Epic Red",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5548,6 +6217,7 @@
     {
       "name": "Faerie",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5555,6 +6225,7 @@
     {
       "name": "Fire Scimitar",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5562,6 +6233,7 @@
     {
       "name": "Flamebrand",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5569,6 +6241,7 @@
     {
       "name": "Frost Dragon",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5576,6 +6249,7 @@
     {
       "name": "Fury",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5583,6 +6257,7 @@
     {
       "name": "Gilded",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5590,6 +6265,7 @@
     {
       "name": "Hatchet",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5597,6 +6273,7 @@
     {
       "name": "Hunter",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5604,6 +6281,7 @@
     {
       "name": "Ice Dagger",
       "value": 1,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5611,6 +6289,7 @@
     {
       "name": "Ice Lord",
       "value": 1,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5618,6 +6297,7 @@
     {
       "name": "Lava Blade",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5625,6 +6305,7 @@
     {
       "name": "Misfortune",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5632,6 +6313,7 @@
     {
       "name": "Nemesis",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5639,6 +6321,7 @@
     {
       "name": "Noble Dagger",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5646,6 +6329,7 @@
     {
       "name": "Overseer",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5653,6 +6337,7 @@
     {
       "name": "Paladin",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5660,6 +6345,7 @@
     {
       "name": "Phantom",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5667,6 +6353,7 @@
     {
       "name": "Pharaoh",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5674,6 +6361,7 @@
     {
       "name": "Proton",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5681,6 +6369,7 @@
     {
       "name": "Ruby",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5688,6 +6377,7 @@
     {
       "name": "Shadow",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5695,6 +6385,7 @@
     {
       "name": "Slab Hammer",
       "value": 1,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5702,6 +6393,7 @@
     {
       "name": "Steel Maiden",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5709,6 +6401,7 @@
     {
       "name": "Striker",
       "value": 1,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5716,6 +6409,7 @@
     {
       "name": "Synergy",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5723,6 +6417,7 @@
     {
       "name": "Unicorn",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5730,6 +6425,7 @@
     {
       "name": "Water Scimitar",
       "value": 1,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 EXOTICS"
@@ -5739,6 +6435,7 @@
     {
       "name": "Void Champion",
       "value": 1650,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 8,
       "tier": "TIER 4 DREAMS"
@@ -5746,6 +6443,7 @@
     {
       "name": "Champion Axe II",
       "value": 950,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5753,6 +6451,7 @@
     {
       "name": "Champion Axe I",
       "value": 1000,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 7,
       "tier": "TIER 4 DREAMS"
@@ -5760,6 +6459,7 @@
     {
       "name": "Black Hole",
       "value": 900,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 7,
       "tier": "TIER 4 DREAMS"
@@ -5767,6 +6467,7 @@
     {
       "name": "Infernal Guardian",
       "value": 800,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5774,6 +6475,7 @@
     {
       "name": "Phantom Cleaver",
       "value": 110,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 DREAMS"
@@ -5781,6 +6483,7 @@
     {
       "name": "Cryobeast",
       "value": 100,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 7,
       "tier": "TIER 4 DREAMS"
@@ -5788,6 +6491,7 @@
     {
       "name": "Permafrost",
       "value": 50,
+      "valtype": "Value",
       "demand": 8,
       "rarity": 7,
       "tier": "TIER 4 DREAMS"
@@ -5795,6 +6499,7 @@
     {
       "name": "Frostbite",
       "value": 65,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5802,6 +6507,7 @@
     {
       "name": "Neon Ancient",
       "value": 65,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5809,6 +6515,7 @@
     {
       "name": "Northern Star",
       "value": 60,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5816,6 +6523,7 @@
     {
       "name": "Spirit Trident",
       "value": 55,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5823,6 +6531,7 @@
     {
       "name": "Dreamwalker",
       "value": 55,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5830,6 +6539,7 @@
     {
       "name": "Twisted",
       "value": 50,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5837,6 +6547,7 @@
     {
       "name": "Cryopierce",
       "value": 50,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5844,6 +6555,7 @@
     {
       "name": "Dark Commander",
       "value": 40,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 DREAMS"
@@ -5851,6 +6563,7 @@
     {
       "name": "Magma",
       "value": 40,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 DREAMS"
@@ -5858,6 +6571,7 @@
     {
       "name": "Northern Blade",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5865,6 +6579,7 @@
     {
       "name": "Aqua Knight",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5872,6 +6587,7 @@
     {
       "name": "Water Demon",
       "value": 25,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 DREAMS"
@@ -5879,6 +6595,7 @@
     {
       "name": "Illumina",
       "value": 15,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 DREAMS"
@@ -5886,6 +6603,7 @@
     {
       "name": "Ethereal Egg",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 DREAMS"
@@ -5893,6 +6611,7 @@
     {
       "name": "Queen Of Hearts",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 DREAMS"
@@ -5900,6 +6619,7 @@
     {
       "name": "The Banisher",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 DREAMS"
@@ -5907,6 +6627,7 @@
     {
       "name": "Demonheart",
       "value": 12,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 DREAMS"
@@ -5914,6 +6635,7 @@
     {
       "name": "Gourd Guardian",
       "value": 10,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 DREAMS"
@@ -5921,6 +6643,7 @@
     {
       "name": "Avalanche",
       "value": 8,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 DREAMS"
@@ -5928,6 +6651,7 @@
     {
       "name": "Darkheart",
       "value": 8,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 2,
       "tier": "TIER 4 DREAMS"
@@ -5935,6 +6659,7 @@
     {
       "name": "Vine",
       "value": 8,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 2,
       "tier": "TIER 4 DREAMS"
@@ -5942,6 +6667,7 @@
     {
       "name": "Runic Blade",
       "value": 8,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 2,
       "tier": "TIER 4 DREAMS"
@@ -5949,6 +6675,7 @@
     {
       "name": "Wendigo",
       "value": 8,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 2,
       "tier": "TIER 4 DREAMS"
@@ -5956,6 +6683,7 @@
     {
       "name": "Rainbow Saber",
       "value": 7,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 DREAMS"
@@ -5963,6 +6691,7 @@
     {
       "name": "Elegant Saber",
       "value": 5,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 2,
       "tier": "TIER 4 DREAMS"
@@ -5970,6 +6699,7 @@
     {
       "name": "Okami Striker",
       "value": 5,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 DREAMS"
@@ -5977,6 +6707,7 @@
     {
       "name": "Legend Hammer",
       "value": 5,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 DREAMS"
@@ -5986,6 +6717,7 @@
     {
       "name": "Champion Blade",
       "value": 1200,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 8,
       "tier": "TIER 4 MYTHICS"
@@ -5993,6 +6725,7 @@
     {
       "name": "Wyvern Slayer",
       "value": 300,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 MYTHICS"
@@ -6000,6 +6733,7 @@
     {
       "name": "Comet",
       "value": 300,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6014,6 +6748,7 @@
     {
       "name": "Competitor Blade II",
       "value": 260,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6021,6 +6756,7 @@
     {
       "name": "Glorious Axe",
       "value": 200,
+      "valtype": "Value",
       "demand": 8,
       "rarity": 7,
       "tier": "TIER 4 MYTHICS"
@@ -6028,6 +6764,7 @@
     {
       "name": "Rainbow Nova",
       "value": 130,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 7,
       "tier": "TIER 4 MYTHICS"
@@ -6035,6 +6772,7 @@
     {
       "name": "Holy Guardian",
       "value": 155,
+      "valtype": "Value",
       "demand": 8,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6042,6 +6780,7 @@
     {
       "name": "Astral Prince",
       "value": 125,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6049,6 +6788,7 @@
     {
       "name": "Hearth",
       "value": 110,
+      "valtype": "Value",
       "demand": 8,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6056,6 +6796,7 @@
     {
       "name": "Cybershot",
       "value": 90,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6063,6 +6804,7 @@
     {
       "name": "Grim Scythe",
       "value": 70,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6070,6 +6812,7 @@
     {
       "name": "Royal Dagger",
       "value": 80,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 7,
       "tier": "TIER 4 MYTHICS"
@@ -6077,6 +6820,7 @@
     {
       "name": "Fragile Heart",
       "value": 60,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 7,
       "tier": "TIER 4 MYTHICS"
@@ -6084,6 +6828,7 @@
     {
       "name": "Ornamace",
       "value": 55,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 7,
       "tier": "TIER 4 MYTHICS"
@@ -6091,6 +6836,7 @@
     {
       "name": "Endofrost",
       "value": 45,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6098,6 +6844,7 @@
     {
       "name": "Water Elemental",
       "value": 35,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6105,6 +6852,7 @@
     {
       "name": "Fire Elemental",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6112,6 +6860,7 @@
     {
       "name": "Festive Scythe",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6119,6 +6868,7 @@
     {
       "name": "Rocket",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6126,6 +6876,7 @@
     {
       "name": "Blitzen's Hammer",
       "value": 12,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6133,6 +6884,7 @@
     {
       "name": "Wind Elemental",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6140,6 +6892,7 @@
     {
       "name": "Seraph",
       "value": 20,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6147,6 +6900,7 @@
     {
       "name": "Cryoshard",
       "value": 20,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6154,6 +6908,7 @@
     {
       "name": "Toxic Battleaxe",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6161,6 +6916,7 @@
     {
       "name": "Freezendo",
       "value": 15,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6168,6 +6924,7 @@
     {
       "name": "Earth Elemental",
       "value": 12,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6175,6 +6932,7 @@
     {
       "name": "Rainbowseer",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6182,6 +6940,7 @@
     {
       "name": "Joy",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6189,6 +6948,7 @@
     {
       "name": "Mortician",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6196,6 +6956,7 @@
     {
       "name": "Black Widow",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6203,6 +6964,7 @@
     {
       "name": "Seer Warrior",
       "value": 12,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6210,6 +6972,7 @@
     {
       "name": "Ice Ancient",
       "value": 10,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6217,6 +6980,7 @@
     {
       "name": "Grimbat",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6224,6 +6988,7 @@
     {
       "name": "Heart Shredder",
       "value": 7,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6231,6 +6996,7 @@
     {
       "name": "Spectre",
       "value": 8,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6238,6 +7004,7 @@
     {
       "name": "Frigid Flambeau",
       "value": 6,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6245,6 +7012,7 @@
     {
       "name": "Winter Prince",
       "value": 6,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6252,6 +7020,7 @@
     {
       "name": "Grim Easter",
       "value": 6,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6259,6 +7028,7 @@
     {
       "name": "RGB Keyboard",
       "value": 6,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6266,6 +7036,7 @@
     {
       "name": "Hex Potion",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6273,6 +7044,7 @@
     {
       "name": "Oblivion",
       "value": 6,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6280,6 +7052,7 @@
     {
       "name": "Easter Valkyrie",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6287,6 +7060,7 @@
     {
       "name": "Clover Chakram",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 MYTHICS"
@@ -6294,6 +7068,7 @@
     {
       "name": "Faberge Wand",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6301,6 +7076,7 @@
     {
       "name": "Rocket Pop",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 3,
       "tier": "TIER 4 MYTHICS"
@@ -6308,6 +7084,7 @@
     {
       "name": "Spring Chakram",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6315,6 +7092,7 @@
     {
       "name": "Stone Ancient",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6322,6 +7100,7 @@
     {
       "name": "Blizzard Berserker",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6329,6 +7108,7 @@
     {
       "name": "Cupid Star",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6336,6 +7116,7 @@
     {
       "name": "Gem Paladin",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6343,6 +7124,7 @@
     {
       "name": "Radiant Star",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6350,6 +7132,7 @@
     {
       "name": "Spike Mace",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6357,6 +7140,7 @@
     {
       "name": "Lava Lord",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 3,
       "tier": "TIER 4 MYTHICS"
@@ -6364,6 +7148,7 @@
     {
       "name": "Snow Shuriken",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6371,6 +7156,7 @@
     {
       "name": "Digital Berserker",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6378,6 +7164,7 @@
     {
       "name": "Plague Hunter",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 3,
       "tier": "TIER 4 MYTHICS"
@@ -6385,6 +7172,7 @@
     {
       "name": "Grand Tree",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6392,6 +7180,7 @@
     {
       "name": "Hellsaw",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6399,6 +7188,7 @@
     {
       "name": "Infected Scythe",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6406,6 +7196,7 @@
     {
       "name": "Jade Chakram",
       "value": 3,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 MYTHICS"
@@ -6413,6 +7204,7 @@
     {
       "name": "Nutty Hammer",
       "value": 3,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6420,6 +7212,7 @@
     {
       "name": "Present Hammer",
       "value": 3,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 MYTHICS"
@@ -6427,6 +7220,7 @@
     {
       "name": "Summer Sundae",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6434,6 +7228,7 @@
     {
       "name": "Cookie Claw",
       "value": 4,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6441,6 +7236,7 @@
     {
       "name": "Count Bokula",
       "value": 3,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 MYTHICS"
@@ -6448,6 +7244,7 @@
     {
       "name": "Xmas Fuse",
       "value": 4,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 MYTHICS"
@@ -6455,6 +7252,7 @@
     {
       "name": "Techno Axe",
       "value": 2,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6462,6 +7260,7 @@
     {
       "name": "Heart Blade",
       "value": 160,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 8,
       "tier": "TIER 4 MYTHICS"
@@ -6469,6 +7268,7 @@
     {
       "name": "Swirly Mint",
       "value": 75,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 7,
       "tier": "TIER 4 MYTHICS"
@@ -6476,6 +7276,7 @@
     {
       "name": "Inferno",
       "value": 80,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 7,
       "tier": "TIER 4 MYTHICS"
@@ -6483,6 +7284,7 @@
     {
       "name": "Turkey Carver",
       "value": 65,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 7,
       "tier": "TIER 4 MYTHICS"
@@ -6490,6 +7292,7 @@
     {
       "name": "Shuriken",
       "value": 65,
+      "valtype": "Value",
       "demand": 6,
       "rarity": 7,
       "tier": "TIER 4 MYTHICS"
@@ -6497,6 +7300,7 @@
     {
       "name": "Ghostwalker",
       "value": 40,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6504,6 +7308,7 @@
     {
       "name": "Fusion Wand",
       "value": 35,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6511,6 +7316,7 @@
     {
       "name": "Windforce",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6518,6 +7324,7 @@
     {
       "name": "Techno Trident",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6525,6 +7332,7 @@
     {
       "name": "Cherry Knight",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6532,6 +7340,7 @@
     {
       "name": "Time Commander",
       "value": 15,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6539,6 +7348,7 @@
     {
       "name": "Rainbow Goop",
       "value": 10,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 5,
       "tier": "TIER 4 MYTHICS"
@@ -6546,6 +7356,7 @@
     {
       "name": "Armor Eye",
       "value": 6,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 3,
       "tier": "TIER 4 MYTHICS"
@@ -6553,6 +7364,7 @@
     {
       "name": "Dark Age",
       "value": 5,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 2,
       "tier": "TIER 4 MYTHICS"
@@ -6560,6 +7372,7 @@
     {
       "name": "Flame Thrower",
       "value": 5,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 2,
       "tier": "TIER 4 MYTHICS"
@@ -6567,6 +7380,7 @@
     {
       "name": "Imp",
       "value": 5,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 2,
       "tier": "TIER 4 MYTHICS"
@@ -6574,6 +7388,7 @@
     {
       "name": "Jade Maiden",
       "value": 5,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6581,6 +7396,7 @@
     {
       "name": "Void",
       "value": 5,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6588,6 +7404,7 @@
     {
       "name": "Duality",
       "value": 4,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 2,
       "tier": "TIER 4 MYTHICS"
@@ -6595,6 +7412,7 @@
     {
       "name": "Onyx",
       "value": 4,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6602,6 +7420,7 @@
     {
       "name": "Sakura",
       "value": 4,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 2,
       "tier": "TIER 4 MYTHICS"
@@ -6609,6 +7428,7 @@
     {
       "name": "Beam Core",
       "value": 4,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6616,6 +7436,7 @@
     {
       "name": "Dark Horse",
       "value": 4,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6623,6 +7444,7 @@
     {
       "name": "Energy Slicer",
       "value": 4,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 2,
       "tier": "TIER 4 MYTHICS"
@@ -6630,6 +7452,7 @@
     {
       "name": "Fang",
       "value": 4,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6637,6 +7460,7 @@
     {
       "name": "Behemoth",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6644,6 +7468,7 @@
     {
       "name": "Cosmic Eye",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6651,6 +7476,7 @@
     {
       "name": "Elemental Scimitar",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6658,6 +7484,7 @@
     {
       "name": "Enchanted Jade",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6665,6 +7492,7 @@
     {
       "name": "Obsidian Lord",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6672,6 +7500,7 @@
     {
       "name": "Plasma Slayer",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6679,6 +7508,7 @@
     {
       "name": "Spider",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6686,6 +7516,7 @@
     {
       "name": "Tech Slicer",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6693,6 +7524,7 @@
     {
       "name": "Vortex",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6700,6 +7532,7 @@
     {
       "name": "Wrath",
       "value": 3,
+      "valtype": "Value",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 MYTHICS"
@@ -6707,6 +7540,7 @@
     {
       "name": "Competitor Blade I",
       "value": 270,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 6,
       "tier": "TIER 4 MYTHICS"
@@ -6716,6 +7550,7 @@
     {
       "name": "Quantum",
       "value": 50,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 8,
       "tier": "TIER 4 LEGENDARIES"
@@ -6723,6 +7558,7 @@
     {
       "name": "Violet Faberge",
       "value": 45,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 7,
       "tier": "TIER 4 LEGENDARIES"
@@ -6730,6 +7566,7 @@
     {
       "name": "Molten",
       "value": 40,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 LEGENDARIES"
@@ -6737,6 +7574,7 @@
     {
       "name": "Planet",
       "value": 35,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 LEGENDARIES"
@@ -6744,6 +7582,7 @@
     {
       "name": "Tropical",
       "value": 30,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 7,
       "tier": "TIER 4 LEGENDARIES"
@@ -6751,6 +7590,7 @@
     {
       "name": "MLG",
       "value": 20,
+      "valtype": "Value",
       "demand": 5,
       "rarity": 6,
       "tier": "TIER 4 LEGENDARIES"
@@ -6758,6 +7598,7 @@
     {
       "name": "Haunted Eyes",
       "value": 6,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 4 LEGENDARIES"
@@ -6765,6 +7606,7 @@
     {
       "name": "Sea Camo",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 4 LEGENDARIES"
@@ -6772,6 +7614,7 @@
     {
       "name": "Berries",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 4 LEGENDARIES"
@@ -6779,6 +7622,7 @@
     {
       "name": "Faberge",
       "value": 5,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6786,6 +7630,7 @@
     {
       "name": "Lapis",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 6,
       "tier": "TIER 4 LEGENDARIES"
@@ -6793,6 +7638,7 @@
     {
       "name": "Cheer",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6800,6 +7646,7 @@
     {
       "name": "Evil",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6807,6 +7654,7 @@
     {
       "name": "Candy Swirl",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6814,6 +7662,7 @@
     {
       "name": "Winter Sky",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6821,6 +7670,7 @@
     {
       "name": "Turkey Time",
       "value": 3,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6828,6 +7678,7 @@
     {
       "name": "Zombie",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6835,6 +7686,7 @@
     {
       "name": "Festive Ninja",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6842,6 +7694,7 @@
     {
       "name": "Gingerbread",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6849,6 +7702,7 @@
     {
       "name": "Royal Faberge",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6856,6 +7710,7 @@
     {
       "name": "Cherries",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6863,6 +7718,7 @@
     {
       "name": "Rainbow Loot",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6870,6 +7726,7 @@
     {
       "name": "Laser",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6877,6 +7734,7 @@
     {
       "name": "Fractured Soul",
       "value": 2,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6884,6 +7742,7 @@
     {
       "name": "Epic Glow",
       "value": 2,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 6,
       "tier": "TIER 4 LEGENDARIES"
@@ -6891,6 +7750,7 @@
     {
       "name": "Skulls",
       "value": 2,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6898,6 +7758,7 @@
     {
       "name": "Spooked",
       "value": 2,
+      "valtype": "Value",
       "demand": 3,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6905,6 +7766,7 @@
     {
       "name": "Frost Fire",
       "value": 1,
+      "valtype": "Value",
       "demand": 7,
       "rarity": 3,
       "tier": "TIER 4 LEGENDARIES"
@@ -6912,6 +7774,7 @@
     {
       "name": "Lollipop",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6919,6 +7782,7 @@
     {
       "name": "Plasma Candy",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6926,6 +7790,7 @@
     {
       "name": "Ghostly Cheer",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6933,6 +7798,7 @@
     {
       "name": "Seaside",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6940,6 +7806,7 @@
     {
       "name": "Bees",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6947,6 +7814,7 @@
     {
       "name": "Rainbow Dye",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6954,6 +7822,7 @@
     {
       "name": "Lantern Wisps",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6961,6 +7830,7 @@
     {
       "name": "Comet Shower",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -6968,6 +7838,7 @@
     {
       "name": "Plasma Hex",
       "value": 1,
+      "valtype": "Value",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -6975,6 +7846,7 @@
     {
       "name": "Gilded Noel",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 5,
       "rarity": 3,
       "tier": "TIER 4 LEGENDARIES"
@@ -6982,6 +7854,7 @@
     {
       "name": "Northern Lights",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 5,
       "rarity": 3,
       "tier": "TIER 4 LEGENDARIES"
@@ -6989,6 +7862,7 @@
     {
       "name": "Rainbow Sno",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -6996,6 +7870,7 @@
     {
       "name": "Energy Spark",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7003,6 +7878,7 @@
     {
       "name": "Arachnid",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7010,6 +7886,7 @@
     {
       "name": "Cauldron",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7017,6 +7894,7 @@
     {
       "name": "Hallow Eve",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7024,6 +7902,7 @@
     {
       "name": "Dapper Snowman",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7031,6 +7910,7 @@
     {
       "name": "Bloxmas",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7038,6 +7918,7 @@
     {
       "name": "Luminous",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7045,6 +7926,7 @@
     {
       "name": "Cavern",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7052,6 +7934,7 @@
     {
       "name": "Void Vision",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7059,6 +7942,7 @@
     {
       "name": "Spooky Camo",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7066,6 +7950,7 @@
     {
       "name": "Spring Sunrise",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7073,6 +7958,7 @@
     {
       "name": "Ladybugs",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7080,6 +7966,7 @@
     {
       "name": "Jellybeans",
       "value": 3,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7087,6 +7974,7 @@
     {
       "name": "Tactical Spook",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7094,6 +7982,7 @@
     {
       "name": "Broken Mirror",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7101,6 +7990,7 @@
     {
       "name": "Skelly Fossil",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7108,6 +7998,7 @@
     {
       "name": "Chained",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7115,6 +8006,7 @@
     {
       "name": "Mint Bark",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7122,6 +8014,7 @@
     {
       "name": "Starfall",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7129,6 +8022,7 @@
     {
       "name": "Fireplace",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7136,6 +8030,7 @@
     {
       "name": "Luna",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7143,6 +8038,7 @@
     {
       "name": "Depths",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7150,6 +8046,7 @@
     {
       "name": "Ghastly",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7157,6 +8054,7 @@
     {
       "name": "Palms",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7164,6 +8062,7 @@
     {
       "name": "Flamingo",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7171,6 +8070,7 @@
     {
       "name": "Rising Spring",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7178,6 +8078,7 @@
     {
       "name": "Pastel Shatter",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7185,6 +8086,7 @@
     {
       "name": "Carrots",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7192,6 +8094,7 @@
     {
       "name": "Sugar Cosmo",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7199,6 +8102,7 @@
     {
       "name": "Sweetcake",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7206,6 +8110,7 @@
     {
       "name": "Sundae",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7213,6 +8118,7 @@
     {
       "name": "Santa Suit",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7220,6 +8126,7 @@
     {
       "name": "Fresh Meat",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7227,6 +8134,7 @@
     {
       "name": "Hallowshock",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7234,6 +8142,7 @@
     {
       "name": "Monster Mash",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7241,6 +8150,7 @@
     {
       "name": "Coaster",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7248,6 +8158,7 @@
     {
       "name": "Neon Skates",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7255,6 +8166,7 @@
     {
       "name": "Wonderland",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7262,6 +8174,7 @@
     {
       "name": "Cryo",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 LEGENDARIES"
@@ -7269,6 +8182,7 @@
     {
       "name": "Decorated Tree",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 3,
       "rarity": 3,
       "tier": "TIER 4 LEGENDARIES"
@@ -7276,6 +8190,7 @@
     {
       "name": "Motherboard",
       "value": 2,
+      "valtype": "Legendaries",
       "demand": 4,
       "rarity": 4,
       "tier": "TIER 4 LEGENDARIES"
@@ -7283,6 +8198,7 @@
     {
       "name": "Frigid",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 5,
       "tier": "TIER 4 LEGENDARIES"
@@ -7290,6 +8206,7 @@
     {
       "name": "Smoulder",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7297,6 +8214,7 @@
     {
       "name": "Grime",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7304,6 +8222,7 @@
     {
       "name": "Infrared",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7311,6 +8230,7 @@
     {
       "name": "Chroma Webs",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7318,6 +8238,7 @@
     {
       "name": "Lightning",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7325,6 +8246,7 @@
     {
       "name": "Volt",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7332,6 +8254,7 @@
     {
       "name": "Omega",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7339,6 +8262,7 @@
     {
       "name": "Bombastic",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7346,6 +8270,7 @@
     {
       "name": "Stained",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7353,6 +8278,7 @@
     {
       "name": "Toon",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7360,6 +8286,7 @@
     {
       "name": "Digital Red",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7367,6 +8294,7 @@
     {
       "name": "Lava Core",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7374,6 +8302,7 @@
     {
       "name": "Alien",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7381,6 +8310,7 @@
     {
       "name": "King of Hearts",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7388,6 +8318,7 @@
     {
       "name": "Galaxy",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7395,6 +8326,7 @@
     {
       "name": "Refract",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7402,6 +8334,7 @@
     {
       "name": "Rainbow Plasma",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7409,6 +8342,7 @@
     {
       "name": "Ecto",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7416,6 +8350,7 @@
     {
       "name": "Infernus",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7423,6 +8358,7 @@
     {
       "name": "Dark Marble",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7430,6 +8366,7 @@
     {
       "name": "Graffiti",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7437,6 +8374,7 @@
     {
       "name": "Camo",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7444,6 +8382,7 @@
     {
       "name": "Chaos Marble",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7451,6 +8390,7 @@
     {
       "name": "Rainbow Leopard",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7458,6 +8398,7 @@
     {
       "name": "Purple Marble",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7465,6 +8406,7 @@
     {
       "name": "Ultra",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7472,6 +8414,7 @@
     {
       "name": "Rose Foil",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7479,6 +8422,7 @@
     {
       "name": "Opal",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7486,6 +8430,7 @@
     {
       "name": "Watermelon",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7493,6 +8438,7 @@
     {
       "name": "Violet Volt",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7500,6 +8446,7 @@
     {
       "name": "Smudge",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7507,6 +8454,7 @@
     {
       "name": "Rose",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7514,6 +8462,7 @@
     {
       "name": "Jellyfish",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7521,6 +8470,7 @@
     {
       "name": "Treasure",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
@@ -7528,6 +8478,7 @@
     {
       "name": "Rainbow",
       "value": 1,
+      "valtype": "Legendaries",
       "demand": 1,
       "rarity": 1,
       "tier": "TIER 4 LEGENDARIES"
